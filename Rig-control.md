@@ -13,10 +13,14 @@ _Pat can use the conventional hamlib via serial/usb, but you'll need to recompil
 ### Installation
 
 Ubuntu/Debian/Mint:
-```sudo apt-get install libhamlib-utils```
+```bash
+sudo apt-get install libhamlib-utils
+```
 
 Apple OS X (Mac Ports):
-```sudo port install hamlib```
+```bash
+sudo port install hamlib
+```
 
 Windows:
 https://sourceforge.net/p/hamlib/wiki/Download/
@@ -26,12 +30,16 @@ https://sourceforge.net/p/hamlib/wiki/Download/
 Let's assume for a minute that you're going to control a Yeasu FT-857nd connected via usb on `/dev/ttyUSB0`, 4800 baud.
 
 Get a list of radio identifiers:
-```rigctl -l```
+```bash
+rigctl -l
+```
 
 The ft-857 is listed with id _122_.
 
 Start the daemon:
-```rigctld -m 122 -r /dev/ttyUSB0 -s 4800```
+```bash
+rigctld -m 122 -r /dev/ttyUSB0 -s 4800
+```
 
 That's it, just leave the daemon running :)
 
@@ -69,6 +77,8 @@ $ pat interactive
 ```
 
 To connect to LA5NTA on 5347KHz via winmor:
-```pat connect winmor:///LA5NTA?freq=5347```
+```bash
+pat connect winmor:///LA5NTA?freq=5347
+```
 
 Good luck!
