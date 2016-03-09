@@ -18,7 +18,7 @@ _If you're building with Go 1.5, be sure to `export GO15VENDOREXPERIMENT=1` befo
 $ go get -u github.com/la5nta/pat
 ```
 
-go get will download the latest release of Pat (including dependencies), build and install the binary at $GOPATH/src/bin/pat.
+go get will download the latest release of Pat (including dependencies), build and install the binary at $GOPATH/bin/pat.
 
 ## The long route
 
