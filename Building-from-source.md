@@ -12,13 +12,13 @@ Pat is dependent on some C libraries, so a C compiler (gcc/clang) must be availa
 
 ## The fast route
 
+_If you're building with Go 1.5, be sure to `export GO15VENDOREXPERIMENT=1` before running go get. This is not needed with Go 1.6 or later._
+
 ```bash
 $ go get -u github.com/la5nta/pat
 ```
 
-This will download (or update) the master branch (including dependencies), build and install the binary at $GOPATH/src/bin/pat.
-
-The master branch is the stable branch for Pat, this is where you'll find the latest **released** Pat version.
+go get will download the latest release of Pat (including dependencies), build and install the binary at $GOPATH/src/bin/pat.
 
 ## The long route
 
@@ -27,6 +27,8 @@ The source code must live inside your Go workspace ($GOPATH). Clone the reposito
 git clone https://github.com/la5nta/pat $GOPATH/src/github.com/la5nta/pat
 cd $GOPATH/src/github.com/la5nta/pat
 ```
+
+_The master branch is the stable branch for Pat, this is where you'll find the latest **released** Pat version._
 
 Initialize and update all git submodules:
 ```bash
