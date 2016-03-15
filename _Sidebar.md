@@ -6,6 +6,8 @@
     - [Rig control](/la5nta/pat/wiki/Rig-control)
     - [WINMOR TNC](/la5nta/pat/wiki/WINMOR-TNC)
         - [with wine](/la5nta/pat/wiki/WINMOR-TNC#running-winmor-under-wine)
+* [FAQs](/la5nta/pat/wiki)
+    - [Install FAQ](/la5nta/pat/wiki/Install-FAQ)
 * [User community](https://groups.google.com/group/pat-users)
 * [Development](/la5nta/pat/wiki)
     - [Building from source](/la5nta/pat/wiki/Building-from-source)
