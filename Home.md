@@ -13,6 +13,6 @@ First things first, [download](http://getpat.io) and [install](/la5nta/wiki/Inst
 Pat provides both a modern GUI and a powerful command line-interface, so most users should feel at home.
 
 * [The command-line interface](/la5nta/pat/wiki/The-command-line-interface).
-* [~~The web GUI~~](/la5nta/pat/wiki/The-web-GUI).
+* [The web GUI](/la5nta/pat/wiki/The-web-GUI).
 
 The first thing to do is to [configure](/la5nta/pat/wiki/The-command-line-interface#configure) the application.
