@@ -3,7 +3,7 @@
 
     On most systems it's as easy as double-clicking the file. The package manager will take of the rest :)
 
-    If that's not working, try using the terminal:
+    Alternatively, the package can be installed using the terminal:
     1. Navigate to the folder where the .deb is located (e.g. `cd ~/Downloads`)
     2. `sudo apt-get install libax25`
     3. `sudo dpkg -i pat_x.y.z_linux_arch.deb` (replace _x.y.z_ and _arch_)
