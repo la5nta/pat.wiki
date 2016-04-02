@@ -10,7 +10,7 @@
 
 * **My distro does not support deb-files. What now?**
 
-    The .zip-archives for "other distributions" contains a self-contained binary that must be installed into your PATH.
+    The .tar.gz-files for "other distributions" contains a self-contained binary that must be installed into your PATH.
 
     Copy the binary `pat_x.y.z_linux_arch/pat` to `/usr/local/bin/` (or `/usr/bin/` if it does not not exist).
 
