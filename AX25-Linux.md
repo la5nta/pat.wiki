@@ -83,6 +83,8 @@ axlisten will print any received and transmitted packets to the console, allowin
 
 ## Using Pat with an AX.25 interface
 
+*All Linux binary releases of Pat includes support for AX.25. If you're building Pat from source use the libax25 [build tag](/la5nta/pat/wiki/Building-from-source#build-tags).*
+
 ### Configuration
 
 Ensure Pat is configured to use the axport defined in ```/etc/ax25/axports```. Example configuration:
