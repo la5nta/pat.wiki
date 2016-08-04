@@ -16,7 +16,7 @@ Each of the AX.25 applications (including Pat) read a particular configuration f
 
 To prepare a new AX.25 port on your system, add this line to your ```/etc/ax25/axports```:
 ```
-wl2k MYCALL-0 9600 255 7 Winlink
+wl2k MYCALL 9600 255 7 Winlink
 ```
 
 The fields you should pay attention to:
