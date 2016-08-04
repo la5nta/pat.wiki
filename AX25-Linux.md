@@ -97,8 +97,7 @@ Ensure Pat is configured to use the axport defined in ```/etc/ax25/axports```. E
       "every": 3600,
       "message": "Winlink P2P",
       "destination": "IDENT"
-      },
-    "rig":"",
+      }
   },
   ...
 }
@@ -117,6 +116,6 @@ Connect URL examples:
 |ax25:///LA1B-10|Connect to the packet RMS node LA1B-10 using the axport defined in the configuration.|
 |ax25:///LD5GU/LA1B-10|Connect via **digipeater LD5GU**.|
 |ax25://thd72/LA1B-10|Connect to LA1B-10 using **axport thd72**.|
-|ax25:///LA1B-10?freq=433725|Connect to LA1B-10 after **QSY to 433.725MHz**.|
+|ax25:///LA1B-10?freq=433725|Connect to LA1B-10 after **QSY* to 433.725MHz**.|
 
-*QSY requires a configured hamlib rig.*
+**QSY (?freq) on connect requires a configured hamlib rig, see [Rig Control](/la5nta/pat/wiki/Rig-control) for more details on this topic.*
