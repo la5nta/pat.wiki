@@ -54,7 +54,7 @@ If everything went fine, you should be ready to [use Pat with your newly configu
 
 *Psst: Execute ```sudo systemctl stop ax25``` to bring down the interface.*
 
-### Bing up the AX.25 interface (manual)
+### Bring up the AX.25 interface (manual)
 
 **Before you start, ensure that your TNC is in KISS mode.**
 
