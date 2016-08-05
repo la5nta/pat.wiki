@@ -87,6 +87,8 @@ axlisten will print any received and transmitted packets to the console, allowin
 
 ### Configuration
 
+For detailed documentation on the AX.25 config attributes, see [godoc.org/github.com/la5nta/pat/cfg](https://godoc.org/github.com/la5nta/pat/cfg#AX25Config).
+
 Ensure Pat is configured to use the axport defined in ```/etc/ax25/axports```. Example configuration:
 
 ```
