@@ -17,9 +17,9 @@ Ubuntu/Debian/Mint:
 sudo apt-get install libhamlib-utils
 ```
 
-Apple OS X (Mac Ports):
+Apple OS X ([Homebrew](http://brew.sh)):
 ```bash
-sudo port install hamlib
+brew install hamlib
 ```
 
 Windows:
