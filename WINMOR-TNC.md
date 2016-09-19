@@ -33,7 +33,7 @@ The next step is to locate the winmor section in Pat's [configuration file](/la5
 Detailed information on each field is described [here](https://godoc.org/github.com/la5nta/pat/cfg#WinmorConfig).
 
 
-_If your radio interface requires PTT control (no vox), make sure you enable [rig control](Rig-control.md)._
+_If your radio interface requires PTT control (no vox), make sure you enable [rig control](la5nta/pat/wiki/Rig-control.md)._
 
 ## Usage
 
