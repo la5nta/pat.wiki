@@ -60,7 +60,7 @@ The next step is to configure each transport this rig is utilized for. This is d
   "winmor": {
     "rig": "my_precious_rig",
     "ptt_ctrl": false,
-    "addr": "",
+    "addr": "localhost:8500",
     "inbound_bandwidth": 1600
   },
   ...
