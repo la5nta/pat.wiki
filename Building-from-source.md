@@ -63,15 +63,3 @@ $ TAGS="libax25 libhamlib" ./make.bash
 ```bash
 dpkg-buildpackage -d -us -uc
 ```
-
-## Windows caveats
-
-Because of the C dependencies (in perticular the LZHUF implementation), you will need to install a minimal unix environment like mingw with msys-base and mingw32-base.
-
-```bash
-# Setup PATH to include MinGW (including msys)
-export PATH="$PATH:/c/MinGW/bin:/c/MinGW/msys/1.0/bin"
-
-# Download build and install
-go get -u -v github.com/la5nta/pat
-```
