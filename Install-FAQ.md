@@ -20,12 +20,12 @@
 
     Most Windows users will probably prefer [Pat's web GUI](/la5nta/pat/wiki/The-web-GUI).
 
-### Apple OS X
+### Apple macOS
 * **I've installed the .pkg, but I can't find Pat in Launchpad?**
 
-    Pat does not have a native OS X GUI, you interact with it through Terminal. Fire up Terminal and type `pat help`.
+    Pat does not have a native macOS GUI, you interact with it through Terminal. Fire up Terminal and type `pat help`.
 
-    Most OS X users will probably prefer [Pat's web GUI](/la5nta/pat/wiki/The-web-GUI).
+    Most macOS users will probably prefer [Pat's web GUI](/la5nta/pat/wiki/The-web-GUI).
 
 ### Raspberry Pi
 * **How do I install Pat on Raspbian/ubuntu?**
