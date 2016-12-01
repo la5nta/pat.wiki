@@ -12,8 +12,6 @@ $ pat http
 
 Pat now acts as a HTTP server that you can connect to with your favorite browser. Try it out, [http://localhost:8080/](http://localhost:8080/).
 
-Please note that it is not recommended to run both `interactive` and `http` modes at the same time. [Here be dragons](https://en.wikipedia.org/wiki/Here_be_dragons).
-
 You can control the active listeners with the `--listen, -l` option:
 ```bash
 $ pat --listen winmor,ardop,ax25,telnet http
