@@ -21,7 +21,7 @@ The default location for the configuration file is `~/.wl2k/config.json`. To ope
 pat configure
 ```
 
-The configuration file is formatted as [json](http://www.w3schools.com/json/).
+The configuration file is formatted as [json](http://www.json.org/).
 
 To get "on the air" you'll first have to set up your callsign, maidenhead locator and secure login credentials. Look for the attributes `mycall`, `locator` and `secure_login_password` and set them appropriately.
 
