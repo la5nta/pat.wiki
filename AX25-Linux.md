@@ -22,7 +22,7 @@ wl2k MYCALL 9600 255 7 Winlink
 The fields you should pay attention to:
 
 * ```wl2k``` is the unique identifier of the port. This must be equal to the "axport" definition in Pat's config, default is *wl2k*.
-* ```MYCALL``` is the callsign of the physical interface to bind to. Set this to you callsign.
+* ```MYCALL``` is the callsign of the physical interface to bind to. Set this to your callsign.
 * ```9600``` is the tty (serial port) baudrate of your TNC. Set this to your TNC's serial speed, or 0 if you are using a softmodem (direwolf/soundmodem).
 
 *Do not insert any blank lines in ```/etc/ax25/axports```, otherwise kissattach may fail with a parse error.*
