@@ -61,9 +61,9 @@ $ pat --listen="winmor,ax25,telnet" http
 
 ## Running WINMOR under Wine
 
-WINMOR runs ~~great~~ under Wine on x86 32/64-bit Linux.
+WINMOR runs great under Wine on x86 32/64-bit Linux.
 
-**Users upgrading to wine-1.8 (Debian Stretch) must run `WINEARCH=win32 wineboot` after the upgrade is complete.**
+**Users upgrading to wine-1.8 (Debian Stretch) may need to run `WINEARCH=win32 wineboot` after the upgrade is complete.**
 
 The installation process can be somewhat awkward, and the steps may vary with different Wine versions and Linux distros. Here are some tips:
   - [Avoid pulseaudio](https://bugs.winehq.org/show_bug.cgi?id=39814). ALSA works fine.
