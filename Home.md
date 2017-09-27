@@ -8,7 +8,12 @@ You may also find valuable information on our **user community group** [pat-user
 
 ## Getting started
 
-First things first, [download](/la5nta/pat/releases) and [install](/la5nta/pat/wiki/Install-FAQ) Pat.
+First things first, you should make sure Pat actually does what you
+need. Look at
+the [client software](http://www.winlink.org/ClientSoftware) page in
+the [WinLink site](http://www.winlink.org/) for a comparison.
+
+Then [download](/la5nta/pat/releases) and [install](/la5nta/pat/wiki/Install-FAQ) Pat.
 
 Pat provides both a modern GUI and a powerful command line-interface, so most users should feel at home.
 
