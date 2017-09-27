@@ -23,7 +23,14 @@ pat configure
 
 The configuration file is formatted as [json](http://www.json.org/).
 
-To get "on the air" you'll first have to set up your callsign, maidenhead locator and secure login credentials. Look for the attributes `mycall`, `locator` and `secure_login_password` and set them appropriately.
+To get "on the air" you'll first have to set up
+your [callsign](https://en.wikipedia.org/wiki/Amateur_radio_call_signs), [maidenhead locator](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) and secure login
+credentials. Look for the attributes `mycall`, `locator` and
+`secure_login_password` and set them appropriately. If you do not have
+a password yet, do not worry, Winlink will create a new one when you
+connect the first time, and you can run configure again to set it. It
+*will* be needed for future communications, so make sure you *do*
+configure it.
 
 Example:
 ```json
