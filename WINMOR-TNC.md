@@ -1,6 +1,7 @@
 Pat supports the software modem WINMOR TNC for connecting to remote nodes over radio. This documents describes how to set up and use Pat with winmor.
 
-The WINMOR TNC software is **not** included with Pat. You will need to download and install it separately.
+The WINMOR TNC software is **not** included with Pat. You will need to
+download and install it separately from the [Winlink site](http://www.winlink.org/WinlinkExpress).
 
 ## Preparing the TNC
 
