@@ -11,7 +11,7 @@
 
     The .tar.gz-files for "other distributions" contains a self-contained binary that must be installed into your PATH.
 
-    Copy the binary `pat_x.y.z_linux_arch/pat` to `/usr/local/bin/` (or `/usr/bin/` if it does not not exist).
+    Copy the binary `pat_x.y.z_linux_arch/pat` to `/usr/local/bin/` (or `/usr/bin/` if it does not exist).
 
 ### Microsoft Windows
 * **The downloaded zip contained only pat.exe, what do it do?**
@@ -34,6 +34,6 @@
 
     _Psst: Download the armhf package._
 
-* **My Raspberry Pi distro does not support deb packages. What now?**
+* **My Raspberry Pi distro does not support deb packages. Now what?**
 
     Sorry, you'll have to [build from source](/la5nta/pat/wiki/Building-from-source).
