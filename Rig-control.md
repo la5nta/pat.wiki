@@ -50,7 +50,7 @@ Now that rigctld is ready to accept connections on it's default port (4532), you
 To make Pat aware of your rig, open up the config ($HOME/.wl2k/config.json) and add a new rig under the `hamlib_rigs`-section:
 ```json
   "hamlib_rigs": {
-    "my_precious_rig": {"address": "localhost:4532", "network": "tcp"},
+    "my_precious_rig": {"address": "localhost:4532", "network": "tcp"}
   },
   ...
 ```
