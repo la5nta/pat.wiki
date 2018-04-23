@@ -61,4 +61,3 @@ Enable automatic startup on boot:
 $ sudo systemctl enable pat@YOUR-LINUX-USERNAME
 ```
 
-Automatic startup will require some special care though. If you have configured winmor/ardop as default listeners, they too must be started at boot (before Pat).
