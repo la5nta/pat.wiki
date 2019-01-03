@@ -29,7 +29,7 @@ The fields you should pay attention to:
 
 ### Bring up the AX.25 interface
 
-**Before you start, ensure that your TNC is in KISS mode.**
+Before you start, ensure that your TNC is in KISS mode.
 
 #### OPTION 1: Via systemd
 
