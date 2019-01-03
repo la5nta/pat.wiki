@@ -27,11 +27,13 @@ The fields you should pay attention to:
 
 *Do not insert any blank lines in ```/etc/ax25/axports```, otherwise kissattach may fail with a parse error.*
 
-### Bring up the AX.25 interface (OPTION 1: Via systemd)
-
-The deb-package comes with a set of scripts to help you manage the AX.25 interface. If you're not running a systemd capable system or did not install Pat via apt, you should skip this section.
+### Bring up the AX.25 interface
 
 **Before you start, ensure that your TNC is in KISS mode.**
+
+#### OPTION 1: Via systemd
+
+The deb-package comes with a set of scripts to help you manage the AX.25 interface. If you're not running a systemd capable system or did not install Pat via apt, you should skip to option 2 (manual).
 
 ```bash
 # Install the systemd script
@@ -54,9 +56,7 @@ If everything went fine, you should be ready to [use Pat with your newly configu
 
 *Psst: Execute ```sudo systemctl stop ax25``` to bring down the interface.*
 
-### Bring up the AX.25 interface (OPTION 2: manual)
-
-**Before you start, ensure that your TNC is in KISS mode.**
+#### OPTION 2: Manual
 
 ```bash
 # Attach axport wl2k to the KISS TNC at /dev/ttyXX
