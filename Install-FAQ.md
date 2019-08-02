@@ -1,7 +1,7 @@
 ### Linux
 * **How do I install the .deb package?**
 
-    On most systems it's as easy as double-clicking the file. The package manager will take of the rest :)
+    On most systems it's as easy as double-clicking the file. The package manager will take care of the rest :)
 
     Alternatively, the package can be installed using the terminal:
     1. Navigate to the folder where the .deb is located (e.g. `cd ~/Downloads`)
