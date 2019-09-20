@@ -32,9 +32,9 @@
 
     Follow the instructions on installing deb-packages, see [Linux](#Linux).
 
-    Also, check out this [video series](https://www.youtube.com/playlist?list=PL1QTYT4Qo9cY98NFmxrTvtGyWI9pgxtFq) on how to get started with Pat on the Raspberry Pi.
-
     *Psst: Download the armhf package.*
+
+    Also, check out this [video series](https://www.youtube.com/playlist?list=PL1QTYT4Qo9cY98NFmxrTvtGyWI9pgxtFq) on how to get started with Pat on the Raspberry Pi.
 
 * **My Raspberry Pi distro does not support deb packages. Now what?**
 
