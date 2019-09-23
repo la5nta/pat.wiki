@@ -4,6 +4,7 @@
     - [The command-line interface](/la5nta/pat/wiki/The-command-line-interface)
     - [The web GUI](/la5nta/pat/wiki/The-web-GUI)
     - [Rig control](/la5nta/pat/wiki/Rig-control)
+    - [ARDOP](/la5nta/pat/wiki/ARDOP)
     - [WINMOR TNC](/la5nta/pat/wiki/WINMOR-TNC)
         - [with wine](/la5nta/pat/wiki/WINMOR-TNC#running-winmor-under-wine)
     - [AX.25 on Linux](/la5nta/pat/wiki/AX25-Linux)
