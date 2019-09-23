@@ -47,9 +47,9 @@ For affected users, there are several workarounds to consider:
 
 Support for HTTPS may be added in the future, but it will most likely be impractical for most users. It may even be illegal on some network, such as wireless networks on amateur radio frequency bands.
 
-## Pat as a system service
+## Running Pat as a background service
 
-The debian packages comes with a systemd unit file that enables users to run Pat's web GUI as a system service. This will require systemd.
+The debian packages comes with a systemd unit file that enables users to run Pat's web GUI as a system service. This will require systemd, which is used by most Linux distributions to manage services.
 
 Start Pat as a system service:
 ```
@@ -61,3 +61,14 @@ Enable automatic startup on boot:
 $ sudo systemctl enable pat@YOUR-LINUX-USERNAME
 ```
 
+### AX.25 and ARDOP as background services
+
+Also included in the debian packages are systemd unit files for ARDOPc and AX.25, which will allow you to control ARDOPc and kissattach as any other background service.
+
+To install these:
+```
+sudo /usr/share/pat/ax25/install-systemd-ax25-unit.bash
+sudo /usr/share/pat/ardopc/install-systemd-ardop-unit.bash
+```
+
+See [AX.25 on Linux](/la5nta/pat/wiki/AX25-Linux#bring-up-the-ax25-interface) for details on how to configure AX.25 ports as a systemd service.
