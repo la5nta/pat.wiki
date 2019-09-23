@@ -33,7 +33,7 @@ On Linux, it is recommended to install the ARDOPc binary to `/usr/local/bin/ardo
 First you'll have to find a node to connect to. Several options are available, but here is one:
 ```bash
 # List all ARDOP stations with the LA prefix (nodes in Norway), sorted by distance
-$ pat rmslist -m -s ardop LA
+$ pat rmslist -s -m ardop LA
 callsign  [gridsq] dist    Az mode(s)              dial freq    center freq url
 LA1J      [JO28UP] 172    174 ARDOP 2000        3.601.50 MHz   3.603.00 MHz ardop:///LA1J?freq=3601.5
 ...
