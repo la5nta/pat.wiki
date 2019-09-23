@@ -72,10 +72,8 @@ This will allow you to configure systemd to automatically start ARDOPc ([and opt
 
 ```bash
 # Install the systemd unit file
+# (the file assumes ardopc is installed at /usr/local/bin/ardopc)
 sudo /usr/share/pat/ardopc/install-systemd-ardop-unit.bash
-
-# Install ARDOPc
-sudo install path-to-ardopc-binary /usr/local/bin/ardopc
 
 # Enable at boot time
 sudo systemctl enable ardop@YOUR-LINUX-USERNAME
