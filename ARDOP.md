@@ -1,21 +1,93 @@
-# How to install and run ARDOP under Linux.
+ARDOP comes in many flavors and versions, but the main stable implementations are:
+* [ARDOPc v1](http://www.cantab.net/users/john.wiseman/Documents/ARDOPC.html) by John Wiseman, for Linux
+* [WIN_ARDOP v1](https://ardop.groups.io/g/users/files) by Rick Muething, for Windows
 
-1. Download the proper binary from http://www.cantab.net/users/john.wiseman/Downloads/Beta/
-    ardopc_64 for the 64 bit, ardopc for the 32 bit, or piardopc for the raspberry pi
+These are the versions currently supported by Pat. ARDOP v2 appears to be [abandoned](https://github.com/la5nta/pat/issues/148#issuecomment-483914337).
 
-2. Make the ardopc executable chmod +x (name of binary)
+Jason / KM4ACK have a great [video tutorial](https://youtu.be/sC79JU-HB_s) showing the basic setup on a Raspberry Pi.
 
-3. Find audio device with arecord -l  and aplay -l 
-    Looking for card number. With mine it says card 1 yours may be different 
+## Configuration
 
-4. Run in terminal with ./ardopc 8515 plughw:1,0 plughw:1,0
-    If you downloaded ardopc_64 or piardopc replace ardopc with what you downloaded
-    8515 is the default port number, if you want a different port you would have to change the number in the pat config
-    plughw:1,0 plughw:1,0 is the capture device and the playback device change it to yours
+To install and configure ARDOP, follow the instructions from the authors (above).
 
-With that running you should be able to connect to ARDOP in the Web GUI or cli 
+Here are a short summary for the Raspberry Pi:
+```bash
+# Download and install ardopc (URL is for the Raspberry Pi version)
+$ wget 'http://www.cantab.net/users/john.wiseman/Downloads/Beta/piardopc' -O /tmp/ardopc
+$ sudo install /tmp/ardopc /usr/local/bin/
 
+# Find the correct sound card identifier (See video tutorial and John Wiseman's comments)
+$ aplay -l
+...
 
-# Map of ARDOP gateways
-Just select ARDOP at the top
-https://www.winlink.org/RMSChannels
+# Configure sound devices (You may need to change "plughw:1,0" depending on above aplay output)
+$ echo 'pcm.ARDOP {type rate slave {pcm "plughw:1,0" rate 48000}}' > ~/.asoundrc
+```
+
+The default [Pat config](/la5nta/pat/wiki/The-command-line-interface#configure) should be sufficient for standard deployments. Detailed information on each field is described [here](https://godoc.org/github.com/la5nta/pat/cfg#ArdopConfig).
+
+On Linux, it is recommended to install the ARDOPc binary to `/usr/local/bin/ardopc`.
+
+## Usage
+
+First you'll have to find a node to connect to. Several options are available, but here is one:
+```bash
+# List all ARDOP stations with the LA prefix (nodes in Norway), sorted by distance
+$ pat rmslist -m -s ardop LA
+callsign  [gridsq] dist    Az mode(s)              dial freq    center freq url
+LA1J      [JO28UP] 172    174 ARDOP 2000        3.601.50 MHz   3.603.00 MHz ardop:///LA1J?freq=3601.5
+...
+```
+
+After starting the ARDOP application, you should be able to connect to a remote station by using the url listed in the above example:
+```bash
+# Connect to a remote station (omit ?freq=... if you don't have/want rig control)
+$ pat connect ardop:///LA1J?freq=3601.5
+```
+
+To allow P2P inbound connections, add ardop to the --listen option when running in interactive mode:
+```bash
+$ pat --listen="ardop" interactive
+2019/09/22 17:41:29 ARDOP TNC (ARDOP TNC_1.0.4.1i-BPQ) initialized
+2016/09/22 17:41:29 Listening for incoming traffic (ardop)...
+> _
+```
+
+... or with the web GUI:
+```bash
+$ pat --listen="ardop,winmor,ax25,telnet" http
+2019/09/22 17:44:04 ARDOP TNC (ARDOP TNC_1.0.4.1i-BPQ) initialized
+2019/09/22 17:44:04 WINMOR TNC v1.5.7.0 initialized
+2019/09/22 17:44:04 Listening for incoming traffic (ardop,winmor,ax25,telnet)...
+2019/09/22 17:44:04 Starting HTTP service (localhost:8080)...
+```
+
+## Configuring ARDOPc to start on boot
+
+The Pat deb packages includes a systemd unit file to manage ARDOPc as a background service.
+
+This is only recommended for users with a functioning setup, as it makes debugging harder.
+
+This will allow you to configure systemd to automatically start ARDOPc ([and optionally Pat](/la5nta/pat/wiki/The-web-GUI#running-pat-as-a-background-service)).
+
+```bash
+# Install the systemd unit file
+sudo /usr/share/pat/ardopc/install-systemd-ardop-unit.bash
+
+# Install ARDOPc
+sudo install path-to-ardopc-binary /usr/local/bin/ardopc
+
+# Enable at boot time
+sudo systemctl enable ardop@YOUR-LINUX-USERNAME
+```
+
+This method requires you to set up `~/.asoundrc` with the correct audio device as `pcm.ARDOP` like this:
+```
+pcm.ARDOP {
+	type rate
+	slave {
+		pcm "hw:0,0" // Change this to the correct value. E.g. "plughw:0,1".
+		rate 48000
+	}
+}
+```
