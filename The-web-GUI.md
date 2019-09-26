@@ -75,4 +75,4 @@ sudo /usr/share/pat/ardopc/install-systemd-ardop-unit.bash
 
 See [AX.25 on Linux](/la5nta/pat/wiki/AX25-Linux#bring-up-the-ax25-interface) for details on how to configure AX.25 ports as a systemd service.
 
-Also see [Configuring ARDOPc to start at boot](https://github.com/la5nta/pat/wiki/ARDOP#configuring-ardopc-to-start-on-boot).
+For ARDOP, see [Configuring ARDOPc to start at boot](https://github.com/la5nta/pat/wiki/ARDOP#configuring-ardopc-to-start-on-boot).
