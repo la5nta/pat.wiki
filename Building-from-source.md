@@ -35,6 +35,11 @@ Initialize and update all git submodules:
 $ git submodule update --init --recursive
 ```
 
+Linux only: download and build libax25
+```
+$ ./make.bash libax25
+```
+
 Build using the make.bash-script:
 ```
 $ ./make.bash
