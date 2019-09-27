@@ -101,3 +101,5 @@ When you are done editing the message, save (nano : `ctrl+o` followed by `ENTER`
 You will now be prompted to add attachments. If you have none, simply hit `ENTER`.. otherwise give the full path to the attachment.
 
 The application will now print your newly composed message, which has been posted to your outbox (`~/.wl2k/mailbox/YOURCALL/out`).
+
+To learn more about how messages are stored on your system, see [The mailbox directory](/la5nta/pat/wiki/The-mailbox-directory).
