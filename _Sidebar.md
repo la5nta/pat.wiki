@@ -14,6 +14,6 @@
 * [User community](https://groups.google.com/group/pat-users)
 * [Development](/la5nta/pat/wiki)
     - [Building from source](/la5nta/pat/wiki/Building-from-source)
-* [In details](/la5nta/pat/wiki)
+* [Advanced topics](/la5nta/pat/wiki)
     - [The mailbox directory](/la5nta/pat/wiki/The-mailbox-directory)
 * [Donate ❤](https://liberapay.com/la5nta)
