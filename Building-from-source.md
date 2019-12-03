@@ -30,14 +30,14 @@ cd $GOPATH/src/github.com/la5nta/pat
 
 _The master branch is the stable branch for Pat, this is where you'll find the latest **released** Pat version._
 
-Initialize and update all git submodules:
-```bash
-$ git submodule update --init --recursive
-```
-
 Linux only: download and build libax25
 ```
 $ ./make.bash libax25
+```
+
+Regenerate the HTTP resources:
+```
+$ go generate
 ```
 
 Build using the make.bash-script:
