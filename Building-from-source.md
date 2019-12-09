@@ -7,7 +7,7 @@ Pat is dependent on some C libraries, so a C compiler (gcc/clang) must be availa
 ## Requirements
 
   - Git
-  - Latest stable [Go](https://golang.org/doc/install) (>=1.5) with [cgo](https://github.com/golang/go/wiki/cgo) enabled
+  - Latest stable [Go](https://golang.org/doc/install) (>=1.10) with [cgo](https://github.com/golang/go/wiki/cgo) enabled
   - A configured [GOPATH](https://github.com/golang/go/wiki/gopath)
 
 ## The fast route
