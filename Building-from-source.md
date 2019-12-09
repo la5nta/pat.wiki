@@ -35,7 +35,7 @@ Linux only: download and build libax25
 $ ./make.bash libax25
 ```
 
-Regenerate the HTTP resources:
+Re-generate the HTTP resources (updates static HTML/JS/CSS files):
 ```
 $ go generate
 ```
