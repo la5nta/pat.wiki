@@ -2,6 +2,8 @@
 
 _This is a document on how to use Pat's command-line interface._
 
+If you prefer, check out KM4ACK's excellent Youtube series [Winlink on a Raspberry Pi](https://www.youtube.com/playlist?list=PL1QTYT4Qo9cY98NFmxrTvtGyWI9pgxtFq).
+
 ## Setting up your text editor
 Pat's command-line interface relies heavily on using an external text editor. For users that are not that familiar with the unix command line environment, this can be challenging at first.
 
