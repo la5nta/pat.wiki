@@ -39,3 +39,20 @@
 * **My Raspberry Pi distro does not support deb packages. Now what?**
 
     Sorry, you'll have to [build from source](/la5nta/pat/wiki/Building-from-source).
+
+### Android
+* **Can I run Pat on my Android device?**
+
+  Yes, but we don't provide pre-built binaries for Android yet. This is mainly due to the limited availability of transports (modems) on the platform.
+
+* **... Ok, how do I install it then?**
+
+  The easiest method is to [build from source](/la5nta/pat/wiki/Building-from-source) in a [termux](https://termux.com/) session. The Go toolchain and other build deps can be installed via apt.
+
+* **Which transports (modes) are supported?**
+
+  Short answer: You're probably limited to telnet (tcp/ip) only.
+
+  The Android kernel does not provide AX.25 support. ARDOP does not run on Android, and neither does WINMOR. Serial modems (e.g. PACTOR) is not supported because Android does not provide regular serial support.
+
+  You can howevere use ARDOP/WINMOR TNCs running on remote systems (via tcp/ip), but you'll probably better of running Pat on the same remote system and accessing it's web gui over the network.
