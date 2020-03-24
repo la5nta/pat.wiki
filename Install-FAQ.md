@@ -55,4 +55,4 @@
 
   The Android kernel does not provide AX.25 support. ARDOP does not run on Android, and neither does WINMOR. Serial modems (e.g. PACTOR) is not supported because Android does not provide regular serial support.
 
-  You can howevere use ARDOP/WINMOR TNCs running on remote systems (via tcp/ip), but you'll probably better of running Pat on the same remote system and accessing it's web gui over the network.
+  You can however use ARDOP/WINMOR TNCs running on remote systems (via tcp/ip), but you are probably better of running Pat on the same remote system and accessing it's web gui over the network.
