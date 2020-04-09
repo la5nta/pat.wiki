@@ -47,6 +47,27 @@ $ ./make.bash
 
 The build output is `./pat` which is a self-contained binary.
 
+## Faster web development
+
+The `bindata_assetfs.go` file contains all of the web resources (HTML, JavaScript and CSS).
+In production builds, it contains a binary string of the original files.
+
+When only making web client changes, you can make that file a shim which loads files off of your local disk instead. That means you don't need to recompile the `pat` binary, just reload the browser to pull in web resource changes.
+
+In `http.go`, find the line:
+
+```
+//go:generate go-bindata-assetfs res/...
+```
+
+and change to:
+
+```
+//go:generate go-bindata-assetfs -debug res/...
+```
+
+Then re-run `go generate && make`.
+
 ## Build tags
 
 Build tags can be used to enable additional features for the build:
