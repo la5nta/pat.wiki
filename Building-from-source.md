@@ -66,7 +66,7 @@ and change to:
 //go:generate go-bindata-assetfs -debug res/...
 ```
 
-Then re-run `go generate && make`.
+Then re-run `go generate && ./make.bash`.
 
 ## Build tags
 
