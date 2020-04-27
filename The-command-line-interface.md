@@ -105,3 +105,27 @@ You will now be prompted to add attachments. If you have none, simply hit `ENTER
 The application will now print your newly composed message, which has been posted to your outbox (`~/.wl2k/mailbox/YOURCALL/out`).
 
 To learn more about how messages are stored on your system, see [The mailbox directory](/la5nta/pat/wiki/The-mailbox-directory).
+
+## Sending your message
+
+To send your message from the outbox, you must connect to an RMS. If you're connected to the internet, you can use the `telnet` alias that ships in config.json:
+
+```
+$ pat connect telnet
+2020/04/27 09:59:56 Connecting to WL2K (telnet)...
+2020/04/27 09:59:58 Connected to 52.1.178.80:8772 (tcp)
+[WL2K-5.0-B2FWIHJM$]
+;PQ: 23883765
+CMS>
+>FC EM RLXENF3IHPA4 258 217 0
+Sending checksum 68
+FS Y
+Remote accepted RLXENF3IHPA4
+Transmitting [Your message subject] [offset 0]
+Your message subject: 100%
+FF
+>FQ
+2020/04/27 09:59:59 Disconnected.
+```
+
+See `pat help connect` for constructing connection URLs for other radio transports.
