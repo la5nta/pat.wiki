@@ -14,7 +14,7 @@ Inside the root mailbox directory, a subdirectory for each callsign is created a
 |----|-----------|
 |`in/` |Received messages are stored here|
 |`out/`|Pending outbound messages are stored here|
-|`sent/`|Outbound messages are moved here once the successfully delivered|
+|`sent/`|Outbound messages are moved here once successfully delivered|
 |`archive/`|Users can move sent and received messages here for archiving|
 
 All other subdirectories are ignored by Pat.
