@@ -15,7 +15,7 @@ Inside the root mailbox directory, a subdirectory for each callsign is created a
 |`in/` |Received messages are stored here|
 |`out/`|Pending outbound messages are stored here|
 |`sent/`|Outbound messages are moved here once the successfully delivered|
-|`archive/`|Users can move send and received messages here for archiving|
+|`archive/`|Users can move sent and received messages here for archiving|
 
 All other subdirectories are ignored by Pat.
 
@@ -27,8 +27,8 @@ Messages are stored (uncompressed) in the same binary format as they are transmi
 
 ## Mailbox synchronization
 
-Although virtually any sync tool can be used, [Syncthing](https://syncthing.net/) has proven to be very versatile and reliable. Much like Pat, Syncthing is an open source application written in Go to support a variaty of platforms (including the Raspberry Pi).
+Although virtually any sync tool can be used, [Syncthing](https://syncthing.net/) has proven to be very versatile and reliable. Much like Pat, Syncthing is an open source application written in Go to support a variety of platforms (including the Raspberry Pi).
 
-Syncthing is decentrialized, meaning it works just as well on a private network (off-grid) as over the Internet.
+Syncthing is decentralized, meaning it works just as well on a private network (off-grid) as over the Internet.
 
 *(anyone is welcome to add a brief getting-started guide, ref [Issue #17](/la5nta/pat/issues/17))*
