@@ -33,7 +33,7 @@ a password yet, do not worry, Winlink will create a new one when you
 connect the first time, and you can run configure again to set it. It
 *will* be needed for future communications, so make sure you *do*
 configure it. Your password will be in the first message in your
-**~/.wl2k/mailbox/CALLSIGN/in** dir. 
+**~/.wl2k/mailbox/mycall/in** dir where mycall is your call sign.
 
 Example:
 ```json
