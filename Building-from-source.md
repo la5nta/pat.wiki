@@ -35,17 +35,18 @@ Linux only: download and build libax25
 $ ./make.bash libax25
 ```
 
-Re-generate the HTTP resources (updates static HTML/JS/CSS files):
-```
-$ go generate
-```
-
 Build using the make.bash-script:
 ```
 $ ./make.bash
 ```
 
 The build output is `./pat` which is a self-contained binary.
+
+(optional) Re-generate the HTTP resources (if you've updated static HTML/JS/CSS files):
+```
+$ go generate && ./make.bash
+```
+
 
 ## Faster web development
 
