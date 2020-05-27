@@ -4,13 +4,13 @@ ARDOP comes in many flavors and versions, but the main stable implementations ar
 
 These are the versions currently supported by Pat. ARDOP v2 appears to be [abandoned](https://github.com/la5nta/pat/issues/148#issuecomment-483914337).
 
-Jason / KM4ACK have a great [video tutorial](https://youtu.be/sC79JU-HB_s) showing the basic setup on a Raspberry Pi.
+Jason / KM4ACK has made a great [video tutorial](https://youtu.be/sC79JU-HB_s) showing the basic setup on a Raspberry Pi.
 
 ## Configuration
 
-To install and configure ARDOP, follow the instructions from the authors (above).
+To install and configure ARDOP, follow the instructions from the authors (links are at the top of the page).
 
-Here are a short summary for the Raspberry Pi:
+Here is a short summary for the Raspberry Pi:
 ```bash
 # Download and install ardopc (URL is for the Raspberry Pi version)
 $ wget 'http://www.cantab.net/users/john.wiseman/Downloads/Beta/piardopc' -O /tmp/ardopc
@@ -30,7 +30,7 @@ On Linux, it is recommended to install the ARDOPc binary to `/usr/local/bin/ardo
 
 ## Usage
 
-First you'll have to find a node to connect to. Several options are available, but here is one:
+First you'll need to find the node you want to connect with. Several options are available, but here is one:
 ```bash
 # List all ARDOP stations with the LA prefix (nodes in Norway), sorted by distance
 $ pat rmslist -s -m ardop LA
@@ -39,13 +39,13 @@ LA1J      [JO28UP] 172    174 ARDOP 2000        3.601.50 MHz   3.603.00 MHz ardo
 ...
 ```
 
-After starting the ARDOP application, you should be able to connect to a remote station by using the url listed in the above example:
+After starting the ARDOP application, you should be able to connect to a remote station by using the URL listed in the example above:
 ```bash
 # Connect to a remote station (omit ?freq=... if you don't have/want rig control)
 $ pat connect ardop:///LA1J?freq=3601.5
 ```
 
-To allow P2P inbound connections, add ardop to the --listen option when running in interactive mode:
+To allow inbound P2P connections, add the command line argument `--listen` while running ardop in the interactive mode:
 ```bash
 $ pat --listen="ardop" interactive
 2019/09/22 17:41:29 ARDOP TNC (ARDOP TNC_1.0.4.1i-BPQ) initialized
@@ -53,7 +53,7 @@ $ pat --listen="ardop" interactive
 > _
 ```
 
-... or with the web GUI:
+...or using the web GUI:
 ```bash
 $ pat --listen="ardop,winmor,ax25,telnet" http
 2019/09/22 17:44:04 ARDOP TNC (ARDOP TNC_1.0.4.1i-BPQ) initialized
@@ -64,9 +64,9 @@ $ pat --listen="ardop,winmor,ax25,telnet" http
 
 ## Configuring ARDOPc to start on boot
 
-The Pat deb packages includes a systemd unit file to manage ARDOPc as a background service.
+The Pat .deb packages include a systemd unit file to manage ARDOPc as a background service.
 
-This is only recommended for users with a functioning setup, as it makes debugging harder.
+This is recommended only for users with a functioning setup, as it makes debugging harder.
 
 This will allow you to configure systemd to automatically start ARDOPc ([and optionally Pat](/la5nta/pat/wiki/The-web-GUI#running-pat-as-a-background-service)).
 
