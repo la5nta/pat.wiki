@@ -8,7 +8,7 @@ Jason / KM4ACK has made a great [video tutorial](https://youtu.be/sC79JU-HB_s) s
 
 ## Configuration
 
-To install and configure ARDOP, follow the instructions from the authors (links are at the top of the page).
+To install and configure ARDOP, follow the instructions from the authors (links are at the top of this page).
 
 Here is a short summary for the Raspberry Pi:
 ```bash
