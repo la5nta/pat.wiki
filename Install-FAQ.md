@@ -14,7 +14,7 @@
     Copy the binary `pat_x.y.z_linux_arch/pat` to `/usr/local/bin/` (or `/usr/bin/` if it does not exist).
 
 ### MacOS
-* **I cannot run pat, MacOS tells me that the software comes from an unidentified developer. What should I do?*
+* **I cannot run pat, MacOS tells me that the software comes from an unidentified developer. What should I do?**
 
 Apple has a solution, please read this: https://support.apple.com/en-gb/guide/mac-help/mh40616/mac
 
