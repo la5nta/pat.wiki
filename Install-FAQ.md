@@ -13,6 +13,13 @@
 
     Copy the binary `pat_x.y.z_linux_arch/pat` to `/usr/local/bin/` (or `/usr/bin/` if it does not exist).
 
+### MacOS
+* **I cannot run pat, MacOS tells me that the software comes from an unidentified developer. What should I do?*
+
+Apple has a solution, please read this: https://support.apple.com/en-gb/guide/mac-help/mh40616/mac
+
+In more details: This is because LA5NTA is not a developer registered at Apple: https://github.com/la5nta/pat/issues/188#issuecomment-592998253
+
 ### Microsoft Windows
 * **The downloaded zip contained only pat.exe, what do it do?**
 
