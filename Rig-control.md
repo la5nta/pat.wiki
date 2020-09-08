@@ -55,7 +55,7 @@ To make Pat aware of your rig, open up the config ($HOME/.wl2k/config.json) and 
   ...
 ```
 
-The next step is to configure each transport this rig is utilized for. This is done by setting the rig variable under `winmor`/`ardop`/`ax25` to the name of your rig:
+The next step is to configure each transport this rig is utilized for. This is done by setting the rig variable under `ardop`/`pactor`/`ax25`/`winmor` to the name of your rig:
 ```json
   "ardop": {
     "rig": "my_precious_rig",
