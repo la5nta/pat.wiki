@@ -40,43 +40,35 @@ Example:
 {
   "mycall": "LA5NTA",
   "locator": "JP20qe",
-  "secure_login_password": "MYPASSWORD",
+  "secure_login_password": "MyPassword",
 }
 ```
 
 For more detailed documentation of the configuration file, see [godocs](https://godoc.org/github.com/la5nta/pat/cfg#Config).
 
-#### WINMOR configuration
-To configure WINMOR you'll need to locate the `winmor` section of the config file. It should look something like this:
+#### ARDOP configuration
+To configure ARDOP you'll need to locate the `ardop` section of the config file. It should look something like this:
 ```json
-"winmor": {
-  "addr": "localhost:8500",
-  "inbound_bandwidth": 1600,
+"ardop": {
+  "addr": "localhost:8515",
+  "arq_bandwidth": {
+    "Forced":false,
+    "Max":500
+  },
+  "beacon_interval": 0,
+  "cwid_enabled": true,
   "rig": "",
   "ptt_ctrl": false
 },
 ```
 
-If you are going to use a WINMOR tnc instance running on your local machine, this default config should be fine.
+If you are going to use an ARDOP TNC instance running on your local machine, this default config should be fine.
 
-`inbound_bandwidth` is the bandwidth used for inbound connections (P2P), either 500 or 1600 (Hz).
+The `arq_bandwidth` parameters controls the bandwidth of a connection. See the documentation of your ARDOP TNC for more details on this topic.
 
 If you need/want rig control (for PTT and QSY over CAT) you will have to define which rig (listed in `hamlib_rigs`) the application should use.
-My `winmor` section would look like this:
-```json
-"winmor": {
-  "addr": "localhost:8500",
-  "inbound_bandwidth": 1600,
-  "rig": "ft897",
-  "ptt_ctrl": true
-},
-```
-Where the "ft897" rig's config looks like this (for use with rigctld):
-```json
-"hamlib_rigs": {
-  "ft897": {"address": "localhost:4532", "network": "tcp"}
-},
-```
+
+More in-depth documentation are available in the wiki pages [ARDOP](/la5nta/pat/wiki/ARDOP) and [Rig control](/la5nta/pat/wiki/Rig-control).
 
 ## Printing the help text
 To print the help text for the application you can run `pat help`, which will provide you with an overview of all commands and options. 
