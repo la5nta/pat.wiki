@@ -1,7 +1,9 @@
+**DEPRECATED: As of July 2020, the WINMOR TNC is [officially deprecated](https://winlink.org/content/winmor_deprecated). Consider using it's predecessor [ARDOP](/la5nta/pat/wiki/ARDOP) instead.**
+
 Pat supports the software modem WINMOR TNC for connecting to remote nodes over radio. This documents describes how to set up and use Pat with winmor.
 
 The WINMOR TNC software is **not** included with Pat. You will need to
-download and install it separately from the [Winlink site](ftp://autoupdate.winlink.org/WINMOR%20TNC/). 
+download and install it separately from ~~the [Winlink site](ftp://autoupdate.winlink.org/WINMOR%20TNC/)~~ (edit: the link is dead). 
 
 ## Preparing the TNC
 
