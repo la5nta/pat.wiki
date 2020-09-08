@@ -6,7 +6,7 @@
     - [Rig control](/la5nta/pat/wiki/Rig-control)
     - [ARDOP](/la5nta/pat/wiki/ARDOP)
     - [AX.25 on Linux](/la5nta/pat/wiki/AX25-Linux)
-    - [PACTOR with SCS modems (beta!)](https://github.com/harenber/ptc-go#setup-1)
+    - [PACTOR with SCS modems](https://github.com/harenber/ptc-go#setup-1) (beta)
     - [WINMOR TNC](/la5nta/pat/wiki/WINMOR-TNC) (deprecated)
 * [FAQs](/la5nta/pat/wiki)
     - [Install FAQ](/la5nta/pat/wiki/Install-FAQ)
