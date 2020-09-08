@@ -1,4 +1,4 @@
-When set up properly, Pat is able to automatically dial the correct frequency for your rig(s). Rig control may also be required to key your transmitter when using winmor or ardop.
+When set up properly, Pat is able to automatically dial the correct frequency for your rig(s). Rig control may also be required to key your transmitter when using ARDOP.
 
 This document will walk you through the required steps in order to get rig control working:
   - [Setting up hamlib's rigctld](#setting-up-hamlibs-rigctld)
@@ -57,11 +57,16 @@ To make Pat aware of your rig, open up the config ($HOME/.wl2k/config.json) and 
 
 The next step is to configure each transport this rig is utilized for. This is done by setting the rig variable under `winmor`/`ardop`/`ax25` to the name of your rig:
 ```json
-  "winmor": {
+  "ardop": {
     "rig": "my_precious_rig",
     "ptt_ctrl": false,
-    "addr": "localhost:8500",
-    "inbound_bandwidth": 1600
+    "addr": "localhost:8515",
+    "arq_bandwidth": {
+      "Forced":false,
+      "Max":500
+    },
+    "beacon_interval": 0,
+    "cwid_enabled": true,
   },
   ...
 ```
@@ -71,14 +76,14 @@ If you need PTT control, simply set `"ptt_ctrl": true`.
 You should now be able to read your rig's current frequency. Try it out:
 ```bash
 $ pat interactive
-> freq winmor
+> freq ardop
 14108.900
 > _
 ```
 
-To connect to LA5NTA on 5347KHz via winmor:
+To connect to LA5NTA on 5347KHz via ardop:
 ```bash
-pat connect winmor:///LA5NTA?freq=5347
+pat connect ardop:///LA5NTA?freq=5347
 ```
 
 Good luck!
