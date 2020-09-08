@@ -66,7 +66,7 @@ The next step is to configure each transport this rig is utilized for. This is d
       "Max":500
     },
     "beacon_interval": 0,
-    "cwid_enabled": true,
+    "cwid_enabled": true
   },
   ...
 ```
