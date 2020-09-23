@@ -18,7 +18,7 @@
 
 Apple has a solution, please read this: https://support.apple.com/en-gb/guide/mac-help/mh40616/mac
 
-In more detail: This is because LA5NTA is not a developer registered at Apple: https://github.com/la5nta/pat/issues/188#issuecomment-592998253
+this is because LA5NTA is not a developer registered with Apple: https://github.com/la5nta/pat/issues/188#issuecomment-592998253
 
 * **I've installed the .pkg, but I can't find Pat in Launchpad?**
 
