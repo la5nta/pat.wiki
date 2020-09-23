@@ -7,7 +7,7 @@
     1. Navigate to the location of the `.deb` file (e.g. `cd ~/Downloads`)
     2. Install the package: `sudo dpkg -i pat_x.y.z_linux_arch.deb` (replace _x.y.z_ and _arch_)
 
-* **My distro does not support deb-files. What do I do?**
+* **My distro does not support `.deb` files. What do I do?**
 
     In the `.tar.gz`-files for _other distributions_ you will find a self-contained binary that must be installed into your PATH.
 
