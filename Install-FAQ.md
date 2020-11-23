@@ -38,10 +38,7 @@ this is because LA5NTA is not a developer registered with Apple: https://github.
 
     Follow the instructions on installing `.deb` packages, see [Linux](#Linux).
 
-    *Note: You will have to download the correct version for your architecture.*
-
-    * Raspberry Pi 1 and 2? Use the armhf packages.
-    * Raspberry Pi 3 and 4? Use the amd64 packages.
+    *Psst: Download the armhf package.*
 
     Also, check out this [video series](https://www.youtube.com/playlist?list=PL1QTYT4Qo9cY98NFmxrTvtGyWI9pgxtFq) on how to get started with Pat on the Raspberry Pi.
 
