@@ -57,7 +57,7 @@ this is because LA5NTA is not a developer registered with Apple: https://github.
 
 * **Which transports (modes) are supported?**
 
-  Short answer: You're probably limited to telnet (tcp/ip) only.
+  Short answer: You're probably limited to Telnet (TCP/IP) only.
 
   The Android kernel does not provide AX.25 support. ARDOP does not run on Android, and neither does WINMOR. Serial modems (e.g. PACTOR) are not supported because Android does not provide regular serial support.
 
