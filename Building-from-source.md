@@ -90,3 +90,7 @@ $ TAGS="libax25 libhamlib" ./make.bash
 ```bash
 dpkg-buildpackage -d -us -uc
 ```
+
+## MacOS packaging
+
+Install [Packages](http://s.sudre.free.fr/Software/Packages/about.html), then run `./make.bash`. Along with the `pat` executable, `make.bash` will generate another file `pat_$VERSION_darwin_amd64_unsigned.pkg`.
