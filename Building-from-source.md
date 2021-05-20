@@ -7,12 +7,10 @@ Pat is dependent on some C libraries, so a C compiler (gcc/clang) must be availa
 ## Requirements
 
   - Git
-  - Latest stable [Go](https://golang.org/doc/install) (>=1.10) with [cgo](https://github.com/golang/go/wiki/cgo) enabled
+  - Latest stable [Go](https://golang.org/doc/install) (>=1.16) with [cgo](https://github.com/golang/go/wiki/cgo) enabled
   - A configured [GOPATH](https://github.com/golang/go/wiki/gopath)
 
 ## The fast route
-
-_If you're building with Go 1.5, be sure to `export GO15VENDOREXPERIMENT=1` before running go get. This is not needed with Go 1.6 or later._
 
 ```bash
 $ go get -u github.com/la5nta/pat
@@ -20,15 +18,15 @@ $ go get -u github.com/la5nta/pat
 
 go get will download the latest release of Pat (including dependencies), build and install the binary at $GOPATH/bin/pat.
 
-## The long route
+## The proper route
 
-The source code must live inside your Go workspace ($GOPATH). Clone the repository to $GOPATH/src/github.com/la5nta/pat:
+Clone the repository:
 ```bash
-git clone https://github.com/la5nta/pat $GOPATH/src/github.com/la5nta/pat
-cd $GOPATH/src/github.com/la5nta/pat
+git clone https://github.com/la5nta/pat
+cd pat
 ```
 
-_The master branch is the stable branch for Pat, this is where you'll find the latest **released** Pat version._
+_The master branch is the stable branch of Pat, this is where you'll find the latest **released** Pat version._
 
 Linux only: download and build libax25
 ```
@@ -47,8 +45,12 @@ The build output is `./pat` which is a self-contained binary.
 $ go generate && ./make.bash
 ```
 
+*Note: As of commit [37f73134](/la5nta/pat/commit/37f73134d61e4dc9e1f9838a2caa802137aa323e), this is no longer applicable. The static web resources are now bundled by the Go compiler at build time using the embed package.*
+
 
 ## Faster web development
+
+*Note: As of commit [37f73134](/la5nta/pat/commit/37f73134d61e4dc9e1f9838a2caa802137aa323e), this is no longer applicable. The static web resources are now bundled by the Go compiler at build time using the embed package.*
 
 The `bindata_assetfs.go` file contains all of the web resources (HTML, JavaScript and CSS).
 In production builds, it contains a binary string of the original files.
