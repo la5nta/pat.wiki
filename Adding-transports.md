@@ -73,4 +73,4 @@ The [transport package](https://godoc.org/github.com/la5nta/wl2k-go/transport) d
 
 By implementing the `TxBuffer` and `Flusher` interfaces, Pat will be able to provide a more accurate download/upload progress indication to the user.
 
-Some modems also support switching to more robust modes while the connection is in progress, those modes can benefit from implementing the `Robust` interface.
+Some modems also support switching to more robust modes while the connection is in progress. Those modes can benefit from implementing the `Robust` interface.
