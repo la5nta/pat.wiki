@@ -18,7 +18,31 @@ source ~/.profile
 See [howtogeek.com's beginners guide to nano](http://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/) to read more about how to use nano.
 
 ## Configure
-The default location for the configuration file is `~/.wl2k/config.json`. To open the file in an editor, simply run the configure command:
+The default location for the configuration file depends on your Pat version.
+<details><summary> >= v0.12</summary>
+<p>
+In v0.12 and later, Pat uses OS-specific best practice locations:
+
+OS | Location
+-- | ---
+Linux/Raspberry Pi | `/home/${user}/.config/pat`
+Mac | `/Users/${user}/Library/Application Support/pat`
+Windows | `C:\Users\${user}\AppData\Local\pat`
+
+Use `pat version` to see your directory locations.
+</p>
+</details>
+
+<details><summary> <= v0.11</summary>
+<p>
+In v0.11 and earlier, Pat uses:
+
+* `~/.wl2k/config.json`
+</p>
+</details>
+
+In any version, to open the file in an editor, simply run the configure command:
+
 ```bash
 pat configure
 ```
@@ -33,7 +57,7 @@ a password yet, do not worry, Winlink will create a new one when you
 connect the first time, and you can run configure again to set it. It
 *will* be needed for future communications, so make sure you *do*
 configure it. Your password will be in the first message in your
-**~/.wl2k/mailbox/mycall/in** dir where mycall is your call sign.
+`~/.local/share/pat/mailbox/YOURCALL/in` dir.
 
 Example:
 ```json
@@ -95,7 +119,7 @@ When you are done editing the message, save (nano : `ctrl+o` followed by `ENTER`
 
 You will now be prompted to add attachments. If you have none, simply hit `ENTER`.. otherwise give the full path to the attachment.
 
-The application will now print your newly composed message, which has been posted to your outbox (`~/.wl2k/mailbox/YOURCALL/out`).
+The application will now print your newly composed message, which has been posted to your outbox (`~/.local/share/pat/mailbox/YOURCALL/out`).
 
 To learn more about how messages are stored on your system, see [The mailbox directory](/la5nta/pat/wiki/The-mailbox-directory).
 
