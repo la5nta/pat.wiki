@@ -21,7 +21,7 @@ $ pat --listen winmor,ardop,ax25,telnet http
 2016/03/15 01:40:50 Listening for incoming traffic (winmor,ardop,telnet,ax25)...
 ```
 
-*Tip: Intead of manually starting Pat from the terminal, consider running it as a [background service](https://github.com/la5nta/pat/wiki/The-web-GUI#running-pat-as-a-background-service).*
+*Tip: Instead of manually starting Pat from the terminal, consider running it as a [background service](https://github.com/la5nta/pat/wiki/The-web-GUI#running-pat-as-a-background-service).*
 
 ## Connecting to Pat from another device/computer
 
