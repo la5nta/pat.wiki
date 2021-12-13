@@ -6,7 +6,7 @@ The primary reason for this design is that users can synchronize and share their
 
 ## Directory overview
 
-The default mailbox path is `$HOME/.wl2k/mailbox/` in pre-v0.12 releases, or can be found in newer releases with `pat version`. It can be customized by the `--mbox` command line option.
+The default mailbox path is `$HOME/.wl2k/mailbox/` in pre-v0.12 releases, or can be found in newer releases with `pat help` or `pat env`. It can be customized by the `--mbox` command line option.
 
 Inside the root mailbox directory, a subdirectory for each callsign is created automatically by Pat. Each subdirectory contains 4 additional directories:
 
