@@ -40,13 +40,6 @@ $ ./make.bash
 
 The build output is `./pat` which is a self-contained binary.
 
-(optional) Re-generate the HTTP resources (if you've updated static HTML/JS/CSS files):
-```
-$ go generate && ./make.bash
-```
-
-*Note: As of commit [37f73134](/la5nta/pat/commit/37f73134d61e4dc9e1f9838a2caa802137aa323e), this is no longer applicable. The static web resources are now bundled by the Go compiler at build time using the embed package.*
-
 
 ## Faster web development
 
