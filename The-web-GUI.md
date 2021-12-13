@@ -7,7 +7,7 @@ Before you start using the GUI you'll first have to [configure](/la5nta/pat/wiki
 Start Pat in **http** mode:
 ```bash
 $ pat http
-2016/03/15 01:34:40 Starting HTTP service (localhost:8080)...
+2016/03/15 01:34:40 Starting HTTP service (http://localhost:8080)...
 ```
 
 Pat now acts as a HTTP server that you can connect to with your favorite browser. Try it out, [http://localhost:8080/](http://localhost:8080/).
