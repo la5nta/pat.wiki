@@ -16,4 +16,5 @@
     - [Adding transports](/la5nta/pat/wiki/Adding-transports)
 * [Advanced topics](/la5nta/pat/wiki)
     - [The mailbox directory](/la5nta/pat/wiki/The-mailbox-directory)
+    - [Peer-to-peer (P2P) messaging](/la5nta/pat/wiki/Peer-to-Peer-(P2P)-messaging)
 * [Donate ❤](https://liberapay.com/la5nta)
