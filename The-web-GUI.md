@@ -76,3 +76,48 @@ sudo /usr/share/pat/ardopc/install-systemd-ardop-unit.bash
 See [AX.25 on Linux](/la5nta/pat/wiki/AX25-Linux#bring-up-the-ax25-interface) for details on how to configure AX.25 ports as a systemd service.
 
 For ARDOP, see [Configuring ARDOPc to start at boot](https://github.com/la5nta/pat/wiki/ARDOP#configuring-ardopc-to-start-on-boot).
+
+## Composing HTML Forms
+
+Pat's command-line interface `composeform` command (e.g. `pat composeform --template 'GENERAL Forms/GPS Position Report'`) only supports simple text-based forms (found in `.txt` files in the forms directory).
+
+The web GUI supports much more powerful HTML form composition (under Action/Compose and then select Template at the bottom of the New messsage popup).
+
+### Form Variable Substitution
+
+In addition to user input of form fields, HTML forms also include automatic substitution of several _insertion tags_. Each of these tags, enclosed in curly braces in the HTML form, has a value substituted. The insertion tags currently implemented by Pat include:
+
+| Tag | Description |
+| --- | ----------- |
+| {MsgSender}           | Message sender call sign |
+| {Callsign}            | ditto  |
+| {ProgramVersion}      | Pat version  |
+| {DateTime}            | Current local date and time  |
+| {UDateTime}           | Current UTC date and time  |
+| {Date}                | local date   |
+| {UDate}               | UTC date  |
+| {UDTG}                | UTC date/time formatted like 021504Z Jan 2006  |
+| {Time}                | Current local time  |
+| {UTime}               | Current UTC time  |
+| {GPS}                 | GPS position in degrees-minutes-sections.fraction with Easting and Northing (see note)|
+| {GPS_DECIMAL}         | GPS position in decimal degrees with Easting and Northing |
+| {GPS_SIGNED_DECIMAL}  | GPS position in signed decimal |
+| {Latitude}            | Latitude in signed decimal  |
+| {latitude}            | ditto  |
+| {Longitude}           | Longitude in signed decimal  |
+| {longitude}           | ditto  |
+| {GridSquare}          | Maidenhead Grid Square   |
+| {GPSValid}            | Is GPS position valid? YES or NO  |
+
+#### Enabling GPS insertion tags when using GPSd
+
+By default, in order to protect user privacy, GPS positions from GPSd are disabled unless you make the following changes to your config.json by setting `enable_http` to allow the web UI to see GPS position data and `allow_forms` to allow GPS location insertion in form templates as in the example:
+
+```json
+  "gpsd": {
+    "enable_http": true,
+    "allow_forms": true,
+    "use_server_time": false,
+    "addr": "localhost:2947"
+  },
+```
