@@ -13,7 +13,7 @@ Pat is dependent on some C libraries, so a C compiler (gcc/clang) must be availa
 ## The fast route
 
 ```bash
-$ go get -u github.com/la5nta/pat
+go get -u github.com/la5nta/pat
 ```
 
 go get will download the latest release of Pat (including dependencies), build and install the binary at $GOPATH/bin/pat.
@@ -72,12 +72,12 @@ Build tags can be used to enable additional features for the build:
 
 To enable both features when using go get:
 ```bash
-$ go get -tags 'libax25 libhamlib' github.com/la5nta/pat
+go get -tags 'libax25 libhamlib' github.com/la5nta/pat
 ```
 
 make.bash uses the $TAGS environment variable for this purpose:
 ```bash
-$ TAGS="libax25 libhamlib" ./make.bash
+TAGS="libax25 libhamlib" ./make.bash
 ```
 
 ## Debian packaging
