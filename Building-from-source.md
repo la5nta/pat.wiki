@@ -13,10 +13,10 @@ Pat is dependent on some C libraries, so a C compiler (gcc/clang) must be availa
 ## The fast route
 
 ```bash
-go get -u github.com/la5nta/pat
+go install github.com/la5nta/pat@latest
 ```
 
-go get will download the latest release of Pat (including dependencies), build and install the binary at $GOPATH/bin/pat.
+go install will download the latest release of Pat (including dependencies), build and install the binary at $HOME/go/bin/pat.
 
 ## The proper route
 
