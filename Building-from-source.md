@@ -43,6 +43,15 @@ The build output is `./pat` which is a self-contained binary.
 
 ## Faster web development
 
+```
+# Start webpack-dev-server
+cd web
+npm start
+
+# Run pat http pointing to the dev server
+PAT_WEB_DEV_ADDR="http://localhost:8081" go run . http
+```
+
 *Note: As of commit [37f73134](/la5nta/pat/commit/37f73134d61e4dc9e1f9838a2caa802137aa323e), this is no longer applicable. The static web resources are now bundled by the Go compiler at build time using the embed package.*
 
 The `bindata_assetfs.go` file contains all of the web resources (HTML, JavaScript and CSS).
