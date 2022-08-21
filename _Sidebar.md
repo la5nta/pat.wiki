@@ -7,6 +7,7 @@
     - [ARDOP](/la5nta/pat/wiki/ARDOP)
     - [AX.25 on Linux](/la5nta/pat/wiki/AX25-Linux)
     - [PACTOR with SCS modems](https://github.com/harenber/ptc-go/wiki#setup) (beta)
+    - [VARA](/la5nta/pat/wiki/VARA)
     - ~~[WINMOR TNC](/la5nta/pat/wiki/WINMOR-TNC)~~ (deprecated)
 * [FAQs](/la5nta/pat/wiki)
     - [Install FAQ](/la5nta/pat/wiki/Install-FAQ)
