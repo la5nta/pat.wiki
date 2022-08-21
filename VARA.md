@@ -19,7 +19,7 @@ First you'll need to find the node you want to connect with. Several options are
 # List all VARA stations with the LA prefix (nodes in Norway), sorted by distance
 $ pat rmslist -s -m varahf LA
 callsign  [gridsq] dist    Az mode(s)              dial freq    center freq url
-LA6M      [JP99GA] 7059    19 VARA 500          7.049.00 MHz   7.050.50 MHz varahf:///LA6M?bw=500&freq=7049
+LA1J      [JO28UP] 172    174 VARA              3.601.50 MHz   3.603.00 MHz varahf:///LA1J?bw=2300&freq=3601.5
 ...
 ```
 
