@@ -26,5 +26,5 @@ LA1J      [JO28UP] 172    174 VARA              3.601.50 MHz   3.603.00 MHz vara
 After starting the VARA application, you should be able to connect to a remote station by using the URL listed in the example above:
 ```bash
 # Connect to a remote station (omit ?freq=... if you don't have/want rig control)
-$ pat connect varahf:///LA6M?bw=500&freq=7049
+$ pat connect varahf:///LA1J?bw=2300&freq=3601.5
 ```
