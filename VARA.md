@@ -1,0 +1,30 @@
+VARA HF and VARA FM are relatively new software transports by José Alberto Nieto Ros, EA5HVK. VARA features a free trial, and the modestly priced registration fee unlocks the full speed of the software modem. The software is *not* open source and only available as a Windows x86 executable, but it has been tested to run well in Linux under WINE, and even on Raspberry Pi/ARM with additional compatibility layers.
+
+## Install
+
+Installing VARA HF or FM on Windows is straightforward: [download the latest version](https://rosmodem.wordpress.com/) from EA5HVK's site. The installer will put shortcuts in your Start Menu, which you can use to launch VARA alongside Pat. Similar to other Pat transports, VARA is not launched by Pat; instead, Pat assumes it's already running.
+
+Installing VARA on x86 Linux is slightly more complicated. VARA seems to work well with [WINE](https://www.winehq.org/), so x86 Linux systems should be as easy as any other WINE software (not easy, but doable).
+
+Raspberry Pi is by far the most difficult platform to use with VARA. WINE is still needed to translate from Windows to Linux, but in addition, [Box86](https://github.com/ptitSeb/box86) is needed to translate from x86 to ARM. [WheezyE KI7POL](https://github.com/WheezyE) maintains a script called [Winelink](https://github.com/WheezyE/Winelink) that does most of the heavy lifting, and [Jason KM4ACK](https://github.com/km4ack) has done a great [tutorial video](https://www.youtube.com/watch?v=kgdSr5SmV0I) on the subject. Note, the Winelink script is only able to install under Raspberry Pi OS 32-bit; the 64-bit OS is not yet supported.
+
+## Configure
+
+The default [Pat config](/la5nta/pat/wiki/The-command-line-interface#configure) should be sufficient for standard deployments. Detailed information on each field is described [here](https://pkg.go.dev/github.com/la5nta/pat@v0.13.0/cfg#VaraConfig).
+
+## Usage
+
+First you'll need to find the node you want to connect with. Several options are available, but here is one:
+```bash
+# List all VARA stations with the LA prefix (nodes in Norway), sorted by distance
+$ pat rmslist -s -m varahf LA
+callsign  [gridsq] dist    Az mode(s)              dial freq    center freq url
+LA6M      [JP99GA] 7059    19 VARA 500          7.049.00 MHz   7.050.50 MHz varahf:///LA6M?bw=500&freq=7049
+...
+```
+
+After starting the VARA application, you should be able to connect to a remote station by using the URL listed in the example above:
+```bash
+# Connect to a remote station (omit ?freq=... if you don't have/want rig control)
+$ pat connect varahf:///LA6M?bw=500&freq=7049
+```
