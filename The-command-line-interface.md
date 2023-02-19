@@ -18,9 +18,7 @@ source ~/.profile
 See [howtogeek.com's beginners guide to nano](http://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/) to read more about how to use nano.
 
 ## Configure
-The default location for the configuration file depends on your Pat version.
-<details><summary> >= v0.12</summary>
-<p>
+
 In v0.12 and later, Pat uses OS-specific best practice locations:
 
 OS | Location
@@ -29,19 +27,9 @@ Linux/Raspberry Pi | `/home/${user}/.config/pat`
 Mac | `/Users/${user}/Library/Application Support/pat`
 Windows | `C:\Users\${user}\AppData\Local\pat`
 
-Use `pat version` to see your directory locations.
-</p>
-</details>
+Use `pat env` to see your directory locations.
 
-<details><summary> <= v0.11</summary>
-<p>
-In v0.11 and earlier, Pat uses:
-
-* `~/.wl2k/config.json`
-</p>
-</details>
-
-In any version, to open the file in an editor, simply run the configure command:
+To open the file in an editor, simply run the configure command:
 
 ```bash
 pat configure
