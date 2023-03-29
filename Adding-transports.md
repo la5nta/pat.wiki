@@ -37,6 +37,10 @@ Both `Modem` and the returned `net.Conn` **must be safe for concurrent access**.
 
 The Dialer must be [registered](https://godoc.org/github.com/la5nta/wl2k-go/transport#RegisterDialer) by Pat on startup. This is typically done after initialization of the modem, [like with the ARDOP transport](https://github.com/la5nta/pat/blob/v0.9.0/connect.go#L292). If no initialization is required, registration can be done by the init() function of the implementing package. This will cause it to be registered as a side effect of importing the package, [like with the telnet transport](https://github.com/la5nta/pat/blob/v0.9.0/connect.go#L21).
 
+### transport.ContextDialer
+
+The [transport.ContextDialer](https://godoc.org/github.com/la5nta/wl2k-go/transport#ContextDialer) has been introduced as an alternative to transport.Dialer. This extends the Dialer concept with the capability of dial cancellation, allowing Pat to cancel a pending connect by cancelling the provided context.
+
 ## net.Listener
 
 The [net.Listener](https://godoc.org/net#Listener) interface encapsulate `net.Conn` in an `Accept()` in order to support incoming connections.
