@@ -39,7 +39,7 @@ The Dialer must be [registered](https://godoc.org/github.com/la5nta/wl2k-go/tran
 
 ### transport.ContextDialer
 
-The [transport.ContextDialer](https://godoc.org/github.com/la5nta/wl2k-go/transport#ContextDialer) has been introduced as an alternative to transport.Dialer. This extends the Dialer concept with the capability of dial cancellation, allowing Pat to cancel a pending connect by cancelling the provided context.
+The [transport.ContextDialer](https://godoc.org/github.com/la5nta/wl2k-go/transport#ContextDialer) has been introduced as an alternative to transport.Dialer. This extends the Dialer concept with the capability of dial cancellation, allowing Pat to cancel a pending connect by cancelling the provided context. The ardop package's [TNC.DialURLContext](https://github.com/la5nta/wl2k-go/blob/v0.11.1/transport/ardop/dial.go#L33-L54) has an example on how to implement this. Another one in [package agwpe](https://github.com/la5nta/wl2k-go/blob/v0.11.1/transport/ax25/agwpe/conn.go#L212-L236).
 
 ## net.Listener
 
