@@ -12,8 +12,7 @@ Make sure your Pat instance is configured for the ax25 engine `agwpe`. Other tha
     "engine": "agwpe",
     "beacon": {"every": 3600, "message": "Winlink P2P", "destination": "IDENT"}
   },
-  "agwpe": {"addr": "localhost:8000", "radio_port": 0},
-  "listen": ["ax25"]
+  "agwpe": {"addr": "localhost:8000", "radio_port": 0}
 }
 ```
 
@@ -23,4 +22,12 @@ The dialing scheme `ax25:///` can be used to initiate a connection once `agwpe` 
 
 ## Listing for inbound P2P connections
 
-Enable the `ax25` listener.
+Run `pat --listener ax25 ...` or enable permanently through the configuration file:
+
+```json
+{
+  ...
+  "listen": ["ax25"],
+  ...
+}
+```
