@@ -2,7 +2,11 @@ The recommended method of connecting Pat with Direwolf is through it's AGWPE int
 
 Once Pat is configured to use `agpw` as it's AX.25 engine, the transport scheme `ax25://` can be used to initate connections and enable the inbound P2P listener.
 
+## Compatibility
+
 The minimum required version of Direwolf is v1.5, however >= v1.6 is highly recommended.
+
+QtSoundModem is currently not compatible, but upcoming release [v0.14.2](https://github.com/la5nta/pat/milestone/41) will fix this.
 
 ## Configuration
 
