@@ -102,7 +102,7 @@ Ensure Pat is configured to use the AX.25 engine `linux` and the axport defined 
     }
   },
   "ax25_linux": {
-    "port": "wl2k",
+    "port": "wl2k"
   }
 }
 ```
