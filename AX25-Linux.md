@@ -95,19 +95,13 @@ Ensure Pat is configured to use the AX.25 engine `linux` and the axport defined 
 {
   "ax25": {
     "engine": "linux",
-    "beacon": {
-      "every": 3600,
-      "message": "Winlink P2P",
-      "destination": "IDENT"
-    }
+    "beacon": {"every": 3600, "message": "Winlink P2P", "destination": "IDENT"}
   },
-  "ax25_linux": {
-    "port": "wl2k"
-  }
+  "ax25_linux": {"port": "wl2k"}
 }
 ```
 
-Pay extra attention to the "port" attribute, this must match the intended axport defined in ```/etc/ax25/axports```.
+Pay extra attention to the `port` attribute of `ax25_linux`, this must match the intended axport defined in ```/etc/ax25/axports```.
 
 ### Usage
 
