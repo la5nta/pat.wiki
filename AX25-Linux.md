@@ -99,7 +99,7 @@ Ensure Pat is configured to use the AX.25 engine `linux` and the axport defined 
       "every": 3600,
       "message": "Winlink P2P",
       "destination": "IDENT"
-      }
+    }
   },
   "ax25_linux": {
     "port": "wl2k",
