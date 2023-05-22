@@ -52,26 +52,7 @@ npm start
 PAT_WEB_DEV_ADDR="http://localhost:8081" go run . http
 ```
 
-*Note: As of commit [37f73134](/la5nta/pat/commit/37f73134d61e4dc9e1f9838a2caa802137aa323e), this is no longer applicable. The static web resources are now bundled by the Go compiler at build time using the embed package.*
-
-The `bindata_assetfs.go` file contains all of the web resources (HTML, JavaScript and CSS).
-In production builds, it contains a binary string of the original files.
-
-When only making web client changes, you can make that file a shim which loads files off of your local disk instead. That means you don't need to recompile the `pat` binary, just reload the browser to pull in web resource changes.
-
-In `http.go`, find the line:
-
-```
-//go:generate go-bindata-assetfs res/...
-```
-
-and change to:
-
-```
-//go:generate go-bindata-assetfs -debug res/...
-```
-
-Then re-run `go generate && ./make.bash`.
+*Note: The static web resources (`./web/dist/`) are bundled by the Go compiler at build time using the embed package.*
 
 ## Build tags
 
