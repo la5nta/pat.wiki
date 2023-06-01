@@ -28,7 +28,7 @@ Make sure your Pat instance is configured for the ax25 engine `agwpe`. Other tha
 
 ### Configuring Dire Wolf
 
-We won't go into the details here, but as a minimum confoiguration you'll probably want to set the desired input/output soundcard (`ADEVICE`) and your callsign (`MYCALL`).
+We won't go into the details here, but as a minimum you'll probably want to set the desired input/output soundcard (`ADEVICE`) and your callsign (`MYCALL`).
 
 Please see [Dire Wolf's user guide](https://github.com/wb2osz/direwolf/raw/master/doc/User-Guide.pdf) for more details.
 
