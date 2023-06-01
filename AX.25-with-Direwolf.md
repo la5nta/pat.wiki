@@ -1,4 +1,4 @@
-# Direwolf (AX.25 aka "packet radio")
+# Direwolf for AX.25 ("packet radio")
 
 [Dire Wolf](https://github.com/wb2osz/direwolf) is a cross-platform soundcard modem for packet radio (AX.25).
 
