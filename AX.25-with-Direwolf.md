@@ -1,4 +1,4 @@
-The recommended method of connecting Pat with Direwolf is through it's AGWPE interface. The ax25+agwpe transport supports both outbound and inbound connections.
+The recommended method of connecting Pat with [Direwolf](https://github.com/wb2osz/direwolf) is through it's AGWPE interface. The ax25+agwpe transport supports both outbound and inbound connections.
 
 Once Pat is configured to use `agwpe` as it's AX.25 engine, the transport scheme `ax25://` can be used to initate connections and enable the inbound P2P listener.
 
