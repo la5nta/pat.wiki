@@ -28,7 +28,7 @@ Make sure your Pat instance is configured for the ax25 engine `agwpe`. Other tha
 
 ## Dialing a node
 
-First of all, make sure direwolf is configured ans running.
+First of all, make sure direwolf is configured and running.
 
 The dialing scheme `ax25:///` can be used to initiate a connection once `agwpe` is configured as the AX.25 engine.
 
