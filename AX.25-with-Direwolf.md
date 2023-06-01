@@ -10,7 +10,7 @@ Once Pat is configured to use `agwpe` as it's AX.25 engine, the transport scheme
 
 The minimum required version of Direwolf is v1.5, however >= v1.6 is highly recommended.
 
-QtSoundModem is currently not compatible, but upcoming release [v0.14.2](https://github.com/la5nta/pat/milestone/41) will fix this.
+QtSoundModem is currently not compatible, but upcoming release [v0.15.0](https://github.com/la5nta/pat/milestone/39) will fix this.
 
 ## Configuration
 
