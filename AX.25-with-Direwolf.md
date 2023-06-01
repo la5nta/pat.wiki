@@ -1,4 +1,8 @@
-The recommended method of connecting Pat with [Direwolf](https://github.com/wb2osz/direwolf) is through it's AGWPE interface. The ax25+agwpe transport supports both outbound and inbound connections.
+# Direwolf (packet/ax25)
+
+[Dire Wolf](https://github.com/wb2osz/direwolf) is a cross-platform soundcard modem for packet radio (AX.25).
+
+The recommended method of connecting Pat with [Dire Wolf](https://github.com/wb2osz/direwolf) is through it's AGWPE interface. The ax25+agwpe transport supports both outbound and inbound connections.
 
 Once Pat is configured to use `agwpe` as it's AX.25 engine, the transport scheme `ax25://` can be used to initate connections and enable the inbound P2P listener.
 
@@ -23,6 +27,8 @@ Make sure your Pat instance is configured for the ax25 engine `agwpe`. Other tha
 ```
 
 ## Dialing a node
+
+First of all, make sure direwolf is configured ans running.
 
 The dialing scheme `ax25:///` can be used to initiate a connection once `agwpe` is configured as the AX.25 engine.
 
