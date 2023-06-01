@@ -40,7 +40,7 @@ The dialing scheme `ax25:///` can be used to initiate a connection once `agwpe` 
 
 ## Listing for inbound P2P connections
 
-Run `pat --listener ax25 ...` or enable permanently through the configuration file:
+Run `pat --listen ax25 ...` or enable permanently through the configuration file:
 
 ```json
 {
