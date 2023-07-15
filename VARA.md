@@ -8,6 +8,37 @@ Installing VARA on x86 Linux is slightly more complicated. VARA seems to work we
 
 Raspberry Pi is by far the most difficult platform to use with VARA. WINE is still needed to translate from Windows to Linux, but in addition, [Box86](https://github.com/ptitSeb/box86) is needed to translate from x86 to ARM. [WheezyE KI7POL](https://github.com/WheezyE) maintains a script called [Winelink](https://github.com/WheezyE/Winelink) that does most of the heavy lifting, and [Jason KM4ACK](https://github.com/km4ack) has done a great [tutorial video](https://www.youtube.com/watch?v=kgdSr5SmV0I) on the subject. Note, the Winelink script is only able to install under Raspberry Pi OS 32-bit; the 64-bit OS is not yet supported.
 
+## Manual WINE installation on an x86 platform
+
+The most sensible way to do this is to install both VARA programs into a separate "bottle" (WINE prefix) where they won't interfere with any other Windows software you may be using and vice versa.
+
+```
+#!/bin/bash
+
+# Location of the wine prefix.
+export WINEPREFIX=$HOME/.wine-winlink
+export WINEARCH=win32
+
+winetricks winxp
+winetricks sound=alsa
+
+winetricks -q dotnet35sp1
+winetricks vb6run
+winetricks vcrun2015
+
+wine VARA\ setup\ \(Run\ as\ Administrator\).exe
+wine VARA\ FM\ setup\ \(Run\ as\ Administrator\).exe
+```
+
+To subsequently launch VARA, you will need to supply the correct environment variables:
+
+```
+env WINEPREFIX=$HOME/.wine-winlink \
+	WINEARCH=win32 \
+	WINEDEBUG=-all \
+	wine $HOME/.wine-winlink/drive_c/VARA/VARA.exe
+```
+
 ## Configure
 
 The default [Pat config](/la5nta/pat/wiki/The-command-line-interface#configure) should be sufficient for standard deployments. Detailed information on each field is described [here](https://pkg.go.dev/github.com/la5nta/pat@v0.13.0/cfg#VaraConfig).
