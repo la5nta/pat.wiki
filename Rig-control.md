@@ -6,7 +6,7 @@ This document will walk you through the required steps in order to get rig contr
 
 ## Setting up hamlib's rigctld
 
-Pat relies on the excellent [hamlib](http://hamlib.org) to do the heavy lifting. The recommended setup is to use **rigctld**, which allows multiple user programs to share one radio.
+Pat relies on the excellent [hamlib](http://hamlib.org) to do the heavy lifting. The recommended setup is to use **rigctld**, which allows multiple user programs to share one radio. Refer to [Hamlib wiki](https://github.com/Hamlib/Hamlib/wiki) for details on how to configure this.
 
 _Pat can use the conventional hamlib via serial/usb, but you'll need to recompile Pat with `-tags libhamlib`._
 
