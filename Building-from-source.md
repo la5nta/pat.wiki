@@ -2,12 +2,12 @@
 
 This document describes how to build the source code using the Go toolchain.
 
-Pat is dependent on some C libraries on some platforms, so having a C compiler (gcc/clang) available in addition to the Go toolchain is recommended.
-
 ## Requirements
 
   - Git
   - Latest stable [Go](https://go.dev/doc/install) (>=1.19)
+
+With certain build configurations, Pat is dependent on some C libraries. Having a C compiler (gcc/clang) available in addition to the Go toolchain is recommended to ensure you'll get the full feature set in your build.
 
 ## The fast route
 
