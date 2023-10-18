@@ -2,13 +2,12 @@
 
 This document describes how to build the source code using the Go toolchain.
 
-Pat is dependent on some C libraries, so a C compiler (gcc/clang) must be available in addition to the Go toolchain.
+Pat is dependent on some C libraries in some build configurations, so having a C compiler (gcc/clang) available in addition to the Go toolchain is recommended.
 
 ## Requirements
 
   - Git
-  - Latest stable [Go](https://golang.org/doc/install) (>=1.19) with [cgo](https://github.com/golang/go/wiki/cgo) enabled
-  - A configured [GOPATH](https://github.com/golang/go/wiki/gopath)
+  - Latest stable [Go](https://go.dev/doc/install) (>=1.19)
 
 ## The fast route
 
