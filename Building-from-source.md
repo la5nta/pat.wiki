@@ -2,7 +2,7 @@
 
 This document describes how to build the source code using the Go toolchain.
 
-Pat is dependent on some C libraries in some build configurations, so having a C compiler (gcc/clang) available in addition to the Go toolchain is recommended.
+Pat is dependent on some C libraries on some platforms, so having a C compiler (gcc/clang) available in addition to the Go toolchain is recommended.
 
 ## Requirements
 
