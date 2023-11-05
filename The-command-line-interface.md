@@ -58,6 +58,11 @@ Example:
 
 For more detailed documentation of the configuration file, see [godocs](https://godoc.org/github.com/la5nta/pat/cfg#Config).
 
+#### Environment variables
+
+[As of v0.15.1](https://github.com/la5nta/pat/pull/429) you can set and override individual config fields using environment variables. Following the same structure as the configuration file, the syntax is `PAT_{field}` and `PAT_{field}_{subfield}`. E.g. `PAT_MYCALL=LA5NTA` and `PAT_ARDOP_ADDR=host:port`.
+
+
 #### ARDOP configuration
 To configure ARDOP you'll need to locate the `ardop` section of the config file. It should look something like this:
 ```json
@@ -81,6 +86,7 @@ The `arq_bandwidth` parameters controls the bandwidth of a connection. See the d
 If you need/want rig control (for PTT and QSY over CAT) you will have to define which rig (listed in `hamlib_rigs`) the application should use.
 
 More in-depth documentation are available in the wiki pages [ARDOP](/la5nta/pat/wiki/ARDOP) and [Rig control](/la5nta/pat/wiki/Rig-control).
+
 
 ## Printing the help text
 To print the help text for the application you can run `pat help`, which will provide you with an overview of all commands and options. 
