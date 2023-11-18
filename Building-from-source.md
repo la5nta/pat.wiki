@@ -53,6 +53,18 @@ PAT_WEB_DEV_ADDR="http://localhost:8081" go run . http
 
 *Note: The static web resources (`./web/dist/`) are bundled by the Go compiler at build time using the embed package.*
 
+## github.com/la5nta/wl2k-go
+
+Core functionality is implemented as a set of Go packages in the neighboring repository [https://github.com/la5nta/wl2k-go](github.com/la5nta/wl2k-go).
+
+To build Pat against local changes in wl2k-go, you'll have to add a [replace directive](https://go.dev/ref/mod#go-mod-file-replace) in Pat's [go.mod](https://go.dev/ref/mod#go-mod-file) file. Clone both repositories into two adjacent folders and run the following command:
+
+```bash
+echo 'replace github.com/la5nta/wl2k-go => ../wl2k-go' >> go.mod && go mod tidy
+```
+
+The resulting modifications to go.mod and go.sum should *not* be committed. When submitting PRs, please submit the wl2k-go changes first.
+
 ## Build tags
 
 Build tags can be used to enable additional features for the build:
