@@ -73,9 +73,9 @@ Build tags can be used to enable additional features for the build:
   - `libhamlib`: Link against libhamlib for serial/usb rig control (no rigctld required).
   - `libax25`: Link against libax25 to enable Linux's AX.25 implementation.
 
-To enable both features when using go get:
+To enable both features when using go install:
 ```bash
-go get -tags 'libax25 libhamlib' github.com/la5nta/pat
+go install -tags 'libax25 libhamlib' github.com/la5nta/pat@latest
 ```
 
 make.bash uses the $TAGS environment variable for this purpose:
