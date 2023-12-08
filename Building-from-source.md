@@ -17,6 +17,8 @@ go install github.com/la5nta/pat@latest
 
 go install will download the latest release of Pat (including dependencies), build and install the binary at $HOME/go/bin/pat.
 
+Replace `latest` with a tag, commit sha or branch name to get a specific version.
+
 ## The proper route
 
 Clone the repository:
