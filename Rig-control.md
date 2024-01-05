@@ -1,4 +1,4 @@
-When set up properly, Pat is able to automatically dial the correct frequency for your rig(s). Rig control may also be required to key your transmitter depending on your modem.
+When set up properly, Pat is able to automatically dial the correct frequency for your rig(s). Rig control may also be required to key your transmitter depending on your modem/transport.
 
 This document will walk you through the required steps in order to get rig control working:
   - [Setting up hamlib's rigctld](#setting-up-hamlibs-rigctld)
