@@ -40,12 +40,17 @@ The configuration file is formatted as [json](http://www.json.org/).
 To get "on the air" you'll first have to set up
 your [callsign](https://en.wikipedia.org/wiki/Amateur_radio_call_signs), [maidenhead locator](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) and secure login
 credentials. Look for the attributes `mycall`, `locator` and
-`secure_login_password` and set them appropriately. If you do not have
-a password yet, do not worry, Winlink will create a new one when you
-connect the first time, and you can run configure again to set it. It
-*will* be needed for future communications, so make sure you *do*
-configure it. Your password will be in the first message in your
-`~/.local/share/pat/mailbox/YOURCALL/in` dir.
+`secure_login_password` and set them appropriately. 
+
+If you are new to Winlink and do not have a password yet, do not worry, Winlink
+will create a new one when you connect the first time. Leave it blank for now,
+and once you get the new password, run configure again to set it. You MUST
+connect via telnet for the first time. The system will automatically send you a
+message with the password, which will be in the first message in your
+`~/.local/share/pat/mailbox/YOURCALL/in` dir. You can read this with `pat read`
+or `pat http`. This password *will* be needed for future communications, so
+make sure you *do* configure it once this message is received.
+
 
 Example:
 ```json
