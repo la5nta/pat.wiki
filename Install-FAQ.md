@@ -59,6 +59,6 @@ this is because LA5NTA is not a developer registered with Apple: https://github.
 
   Short answer: You're probably limited to Telnet (TCP/IP) only.
 
-  The Android kernel does not provide AX.25 support. ARDOP does not run on Android, and neither does WINMOR. Serial modems (e.g. PACTOR) are not supported because Android does not provide regular serial support.
+  The Android kernel does not provide AX.25 support. ARDOP does not run on Android, and neither does VARA. Serial modems (e.g. PACTOR) are not supported because Android does not provide regular serial support.
 
-  You can, however, use ARDOP/WINMOR TNCs running on remote systems (via TCP/IP), but you are probably better off running Pat on the same remote system and accessing its web gui over the network.
+  You can, however, use ARDOP/VARA TNCs running on remote systems (via TCP/IP), but you are probably better off running Pat on the same remote system and accessing its web gui over the network.
