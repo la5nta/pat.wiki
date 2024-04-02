@@ -1,6 +1,6 @@
 ARDOP comes in many flavors and versions, but the main stable implementations are:
 * [ARDOPc v1](http://www.cantab.net/users/john.wiseman/Documents/ARDOPC.html) by John Wiseman, for Linux
-  - Consider [Peter LaRue's fork](https://github.com/pflarue/ardop) instead. It includes fixes for the decoding issues seen with newer kernels.
+  - Consider Peter LaRue's fork [ardopcf](https://github.com/pflarue/ardop) instead. It includes many [improvements and bug fixes](https://github.com/pflarue/ardop/blob/master/changelog.md).
 * [WIN_ARDOP v1](https://ardop.groups.io/g/users/files) by Rick Muething, for Windows
 
 These are the versions currently supported by Pat. ARDOP v2 appears to be [abandoned](https://github.com/la5nta/pat/issues/148#issuecomment-483914337).
