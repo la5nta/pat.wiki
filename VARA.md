@@ -12,7 +12,7 @@ Raspberry Pi is by far the most difficult platform to use with VARA. WINE is sti
 
 The most sensible way to do this is to install both VARA programs into a separate "bottle" (WINE prefix) where they won't interfere with any other Windows software you may be using and vice versa.
 
-```
+```bash
 #!/bin/bash
 
 # Location of the wine prefix.
@@ -32,16 +32,25 @@ wine VARA\ FM\ setup\ \(Run\ as\ Administrator\).exe
 
 To subsequently launch VARA, you will need to supply the correct environment variables:
 
-```
+```bash
 env WINEPREFIX=$HOME/.wine-winlink \
 	WINEARCH=win32 \
 	WINEDEBUG=-all \
 	wine $HOME/.wine-winlink/drive_c/VARA/VARA.exe
 ```
 
+And similarly for VARAFM:
+
+```bash
+env WINEPREFIX=$HOME/.wine-winlink \
+	WINEARCH=win32 \
+	WINEDEBUG=-all \
+	wine $HOME/.wine-winlink/drive_c/VARA\ FM/VARAFM.exe
+```
+
 ## Configure
 
-The default [Pat config](/la5nta/pat/wiki/The-command-line-interface#configure) should be sufficient for standard deployments. Detailed information on each field is described [here](https://pkg.go.dev/github.com/la5nta/pat@v0.13.0/cfg#VaraConfig).
+The default [Pat config](/la5nta/pat/wiki/The-command-line-interface#configure) should be sufficient for standard deployments. Detailed information on each field is described [here](https://pkg.go.dev/github.com/la5nta/pat@v0.16.0/cfg#VaraConfig).
 
 ## Usage
 
@@ -57,5 +66,5 @@ LA1J      [JO28UP] 172    174 VARA              3.601.50 MHz   3.603.00 MHz vara
 After starting the VARA application, you should be able to connect to a remote station by using the URL listed in the example above:
 ```bash
 # Connect to a remote station (omit ?freq=... if you don't have/want rig control)
-$ pat connect varahf:///LA1J?bw=2300&freq=3601.5
+$ pat connect "varahf:///LA1J?bw=2300&freq=3601.5"
 ```
