@@ -46,6 +46,9 @@ Chrome/Chromium is one of the first browsers to [deprecate powerful features on 
 For affected users, there are several workarounds to consider:
 * Use a SSH tunnel
 * Run a reverse HTTP proxy on localhost
+* Enable "Insecure origins treated as secure" flag in Chrome
+ [chrome://flags/#unsafely-treat-insecure-origin-as-secure] 
+  Add your PAT server, complete with protocol and port eg. http://patserver.local:8080
 
 Support for HTTPS may be added in the future, but it will most likely be impractical for most users. It may even be illegal on some network, such as wireless networks on amateur radio frequency bands.
 
