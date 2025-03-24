@@ -31,7 +31,7 @@ In the web GUI, under the Action menu, choose Compose to begin composing a new m
 Sending messages
 ----------------
 
-After posting a message, it is saved to the outbox and needs to be transmitted. Under the Action menu, choose Connect. For the transport, choose AX.25, and for the target, enter the call sign of your recipient **with an SSID of -0**. For instance, if your intended recipient is W1AW, you should target W1AW-0. With that, you're ready to send!
+After posting a message, it is saved to the outbox and needs to be transmitted. Under the Action menu, choose Connect. For the transport, choose AX.25, and for the target, enter the call sign of your recipient.
 
 [1]: https://www.youtube.com/watch?v=AxdUZD11q_I
 [2]: /la5nta/pat/wiki/The-web-GUI
