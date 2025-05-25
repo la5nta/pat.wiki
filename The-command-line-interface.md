@@ -19,6 +19,8 @@ See [howtogeek.com's beginners guide to nano](http://www.howtogeek.com/howto/429
 
 ## Configure
 
+As of v0.17.0, the easiest way to configure Pat is through the web GUI (run `pat http` and visit the configuration page from the Action dropdown). However, you can also configure Pat directly by editing its configuration file as described below.
+
 In v0.12 and later, Pat uses OS-specific best practice locations:
 
 OS | Location
