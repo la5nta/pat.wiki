@@ -23,4 +23,4 @@ Pat provides both a modern GUI and a powerful command line-interface, so most us
 * [The command-line interface](/la5nta/pat/wiki/The-command-line-interface).
 * [The web GUI](/la5nta/pat/wiki/The-web-GUI).
 
-The first thing to do is to [configure](/la5nta/pat/wiki/The-command-line-interface#configure) the application.
+The first thing to do is to [configure](/la5nta/pat/wiki/The-command-line-interface#configure) the application. As of v0.17.0, you can do this via [The web GUI](/la5nta/pat/wiki/The-web-GUI).
