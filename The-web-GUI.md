@@ -1,6 +1,8 @@
 As promised, Pat comes with both a command-line interface and a **Web GUI**.
 
-Before you start using the GUI you'll first have to [configure](/la5nta/pat/wiki/The-command-line-interface#configure) via the command-line.
+~~Before you start using the GUI you'll first have to [configure](/la5nta/pat/wiki/The-command-line-interface#configure) via the command-line.~~
+
+If you haven't configured Pat yet, go ahead and fire up the web server and you'll be redirected to the configuration page.
 
 ## Starting the web server
 
