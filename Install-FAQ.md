@@ -17,7 +17,7 @@
 
 * Can I install Pat using Homebrew?
 
-  Yes, through out [third-party repository](https://github.com/la5nta/homebrew-pat) (tap):
+  Yes, through our [third-party repository](https://github.com/la5nta/homebrew-pat) (tap):
 
   ```
   brew install la5nta/tap/pat
