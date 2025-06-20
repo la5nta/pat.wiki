@@ -14,11 +14,21 @@
     Copy the binary `pat_x.y.z_linux_arch/pat` to `/usr/local/bin/` (or `/usr/bin/` if it does not exist).
 
 ### Apple MacOS
+
+* Can I install Pat using Homebrew?
+
+  Yes, through out [third-party repository](https://github.com/la5nta/homebrew-pat) (tap):
+
+  ```
+  brew tap la5nta/pat
+  brew install pat
+  ```
+
 * **I cannot run pat. MacOS tells me that the software comes from an unidentified developer. What should I do?**
 
-Apple has a solution, please read this: https://support.apple.com/en-gb/guide/mac-help/mh40616/mac
+  Apple has a solution, please read this: https://support.apple.com/en-gb/guide/mac-help/mh40616/mac
 
-this is because LA5NTA is not a developer registered with Apple: https://github.com/la5nta/pat/issues/188#issuecomment-592998253
+  See [#188](https://github.com/la5nta/pat/issues/188#issuecomment-592998253) for more details.
 
 * **I've installed the .pkg, but I can't find Pat in Launchpad?**
 
