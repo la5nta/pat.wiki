@@ -20,8 +20,7 @@
   Yes, through out [third-party repository](https://github.com/la5nta/homebrew-pat) (tap):
 
   ```
-  brew tap la5nta/pat
-  brew install pat
+  brew install la5nta/tap/pat
   ```
 
 * **I cannot run pat. MacOS tells me that the software comes from an unidentified developer. What should I do?**
