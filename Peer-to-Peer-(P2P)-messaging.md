@@ -28,10 +28,14 @@ Composing a message
 
 In the web GUI, under the Action menu, choose Compose to begin composing a new message. Enter the recipient's call sign in the "To:" field as usual and a subject if desired. Check the box for "P2P Only" to make sure the message is not routed to Winlink CMS servers. Finally, type your message and add any attachments you may wish to send, and click Post.
 
-Sending messages
-----------------
+Initiating a P2P session
+------------------------
 
-After posting a message, it is saved to the outbox and needs to be transmitted. Under the Action menu, choose Connect. For the transport, choose AX.25, and for the target, enter the call sign of your recipient.
+After posting a message, it is saved to the outbox and needs to be transmitted. To initiate a P2P session and send the message, you connect to the other peer just like you would with a regular RMS station.
+
+Under the Action menu, choose Connect. For the transport, choose your desired transport (e.g. AX.25), and for the target, enter the call sign of your recipient. Pat will then initiate the connection and send any messages queued for that recipient.
+
+This is contrary to how P2P works in Winlink Express, where the user must first start a "P2P" session before being able to connect to the peer. With Pat, the P2P session is initiated by a regular connect call to the peer's callsign.
 
 [1]: https://www.youtube.com/watch?v=AxdUZD11q_I
 [2]: /la5nta/pat/wiki/The-web-GUI
