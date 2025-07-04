@@ -37,6 +37,8 @@ Under the Action menu, choose Connect. For the transport, choose your desired tr
 
 This is contrary to how P2P works in Winlink Express, where the user must first start a "P2P" session before being able to connect to the peer. With Pat, the P2P session is initiated by a regular connect call to the peer's callsign.
 
+It is important to note that if you are connecting to a user on Winlink Express, they *must* have a "P2P session" active to be able to receive your connection. If they do not, the connection may seem to hang or sit idle after being established.
+
 [1]: https://www.youtube.com/watch?v=AxdUZD11q_I
 [2]: /la5nta/pat/wiki/The-web-GUI
 [3]: /la5nta/pat/wiki/AX25-Linux
