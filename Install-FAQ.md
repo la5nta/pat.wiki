@@ -21,6 +21,7 @@
 
   ```
   brew install la5nta/tap/pat
+  brew services start pat # Optional, to run `pat http` as a launchd service
   ```
 
 * **I cannot run pat. MacOS tells me that the software comes from an unidentified developer. What should I do?**
