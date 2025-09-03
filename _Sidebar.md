@@ -4,6 +4,7 @@
     - [The command-line interface](/la5nta/pat/wiki/The-command-line-interface)
     - [The web GUI](/la5nta/pat/wiki/The-web-GUI)
     - [Rig control](/la5nta/pat/wiki/Rig-control)
+    - [HF Propagation Prediction](/la5nta/pat/wiki/HF-Propagation-Prediction)
     - [ARDOP](/la5nta/pat/wiki/ARDOP)
     - [AX.25 with Direwolf](/la5nta/pat/wiki/AX.25-with-Direwolf)
     - [AX.25 with Linux kernel](/la5nta/pat/wiki/AX25-Linux)
