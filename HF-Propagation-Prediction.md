@@ -15,9 +15,9 @@ When VOACAP is available, Pat will:
   - Helps you identify which stations are most likely to provide reliable connections
 - Sort RMS stations by connection quality based on current propagation conditions
 
-## Installation
+## Setup
 
-Different operating systems require different VOACAP implementations:
+Pat supports VOACAP on all major platforms. In most cases, you only need to install VOACAP and Pat will automatically detect and use it—no manual setup required.
 
 ### Installing VOACAP
 
@@ -36,6 +36,7 @@ Note: This method will only work on recently updated systems running Debian Trix
 For other Linux distributions, follow the installation instructions in the VOACAPL GitHub repository:
 https://github.com/jawatson/voacapl?tab=readme-ov-file#installation
 
+
 #### macOS
 
 Install VOACAPL using Homebrew:
@@ -44,54 +45,53 @@ Install VOACAPL using Homebrew:
 brew install la5nta/tap/voacapl
 ```
 
+
 #### Windows
 
-1. Download and install the original VOACAP implementation (ITSHFBC):
-   - Download link: https://www.greg-hand.com/versions/itshfbc_180417a.exe
-   - Installation instructions: https://www.greg-hand.com/hfwin32.html
-   - The default installation path is `c:\itshfbc`
+To install VOACAP on Windows:
+- Download the original VOACAP implementation (ITSHFBC): [itshfbc_180417a.exe](https://www.greg-hand.com/versions/itshfbc_180417a.exe)
+- See installation instructions: [Greg Hand’s HFWin32 page](https://www.greg-hand.com/hfwin32.html)
+- Install VOACAP to `c:\itshfbc` (this is the default and is required for Pat’s automatic detection)
 
-### Setting Up Data Files
 
-After installing VOACAPL on Unix-based systems (macOS, Linux), run the setup script:
-
-```bash
-makeitshfbc
-```
-
-This will create the necessary data files in the `~/itshfbc` directory.
-
-## Configuring Pat
+### Configuring Pat
 
 After installing VOACAP, Pat will automatically detect and use it for propagation predictions. No additional configuration is required in most cases.
 
-If you wish to explicitly enable, disable, or configure the prediction engine:
+#### Advanced Configuration
 
-1. Run the configuration tool:
-   ```bash
-   pat configure
-   ```
+By default, Pat looks for the VOACAP executable in your system’s `$PATH`. On Windows, the expected location is `c:\itshfbc\bin_win\voacapw.exe`.
 
-2. Add or modify the `prediction` section:
+Pat will automatically search for VOACAP data files in the following locations:
+- `~/itshfbc` (Unix/macOS, voacapl's makeitshfbc installs data files here)
+- `/usr/share/voacapl/itshfbc` (Unix/macOS)
+- `/usr/local/share/voacapl/itshfbc` (Unix/macOS)
+- `$(brew --prefix)/share/voacapl/itshfbc` (macOS with Homebrew)
+- `c:\itshfbc` (Windows)
 
-   To explicitly disable prediction:
-   ```json
-   "prediction": {
-     "engine": "disabled"
-   }
-   ```
+If you wish to explicitly enable, disable, or configure the prediction engine, or specify custom paths, you can do so in your Pat configuration. Run the configuration tool:
 
-   To explicitly enable VOACAP (not usually needed as autodetection is the default):
-   ```json
-   "prediction": {
-     "engine": "voacap"
-   }
-   ```
+```bash
+pat configure
+```
 
-## Advanced Configuration
+Then add or modify the `prediction` section as needed:
 
-If you installed VOACAP in a non-standard location or need more control over the prediction engine:
+To explicitly disable prediction:
+```json
+"prediction": {
+  "engine": "disabled"
+}
+```
 
+To explicitly enable VOACAP (not usually needed as autodetection is the default):
+```json
+"prediction": {
+  "engine": "voacap"
+}
+```
+
+To specify custom executable and data directory paths:
 ```json
 "prediction": {
   "engine": "voacap",
@@ -102,16 +102,12 @@ If you installed VOACAP in a non-standard location or need more control over the
 }
 ```
 
-For standard installations:
-- Windows: Leave fields blank to use default paths (`c:\itshfbc\bin_win\voacapw.exe` for executable and `c:\itshfbc` for data_dir)
-- Unix platforms: Leave fields blank to use default paths (`voacapl` for executable and `~/itshfbc` for data_dir)
-
 
 
 ## Troubleshooting
 
 - **"Failed to find executable"**: Ensure the VOACAP executable is in your PATH or specify the full path in your Pat configuration
-- **"Failed to find datadir"**: Make sure you've run `makeitshfbc` and the itshfbc directory exists
+- **"Failed to find datadir"**: If Pat cannot find the VOACAP data files, see the Advanced Configuration section for the list of search paths and instructions for manual setup.
 - **Empty or zero predictions**: Check that your station's Maidenhead grid square is correctly set in Pat's configuration
 - **No prediction values shown with automatic detection**: If using automatic detection and no prediction values appear, check that VOACAP is properly installed and accessible
 
