@@ -14,8 +14,7 @@ The minimum required version of Direwolf is v1.5, however >= v1.6 is highly reco
 
 ## Configuration
 
-Make sure your Pat instance is configured for the ax25 engine `agwpe`. Other than that the default configuration should be OK for most users. The `,`
-  `"agwpe": {"addr": "localhost:8001", "radio_port": 0}` line will need to be added, as the engine is not specified in the initial, default AX.25 configuration json. You will need to specify the IP address and AGW port of your direwolf session here.
+Make sure your Pat instance is configured for the ax25 engine `agwpe`. Other than that the default configuration should be OK for most users.
 
 ```json
 {
