@@ -45,7 +45,7 @@ That's it, just leave the daemon running :)
 
 ## Configuration
 
-Now that rigctld is ready to accept connections on it's default port (4532), you'll need to configure Pat.
+Now that rigctld is ready to accept connections on its default port (4532), you'll need to configure Pat.
 
 To make Pat aware of your rig, open up the config (`~/.wl2k/config.json` or use `pat help` to find the config directory) and add a new rig under the `hamlib_rigs`-section:
 ```json

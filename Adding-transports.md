@@ -1,6 +1,6 @@
 ## Introduction
 
-This document aims to describe the basics of implementing a new transport driver for Pat. Although the architecture is rather simple, the differences in various modes tends to require different approches in the implementation details. Therefore, this document focuses on providing an overview of the required API exposed by a package/type to be used as a transport in Pat.
+This document aims to describe the basics of implementing a new transport driver for Pat. Although the architecture is rather simple, the differences in various modes tends to require different approaches in the implementation details. Therefore, this document focuses on providing an overview of the required API exposed by a package/type to be used as a transport in Pat.
 
 The project's codebase relies heavily on the concept of [Interfaces in Go](https://jordanorelli.com/post/32665860244/how-to-use-interfaces-in-go), and especially so when it comes to supporting various transport ("modes").
 

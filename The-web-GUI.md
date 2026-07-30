@@ -86,7 +86,7 @@ For ARDOP, see [Configuring ARDOPc to start at boot](https://github.com/la5nta/p
 
 Pat's command-line interface `composeform` command (e.g. `pat composeform --template 'GENERAL Forms/GPS Position Report'`) only supports simple text-based forms (found in `.txt` files in the forms directory).
 
-The web GUI supports much more powerful HTML form composition (under Action/Compose and then select Template at the bottom of the New messsage popup).
+The web GUI supports much more powerful HTML form composition (under Action/Compose and then select Template at the bottom of the New message popup).
 
 ### Form Variable Substitution
 
