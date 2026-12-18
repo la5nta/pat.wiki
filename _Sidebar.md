@@ -8,7 +8,7 @@
     - [ARDOP](/la5nta/pat/wiki/ARDOP)
     - [AX.25 with Direwolf](/la5nta/pat/wiki/AX.25-with-Direwolf)
     - [AX.25 with Linux kernel](/la5nta/pat/wiki/AX25-Linux)
-    - [PACTOR with SCS modems](https://github.com/harenber/ptc-go/wiki#setup)
+    - [PACTOR with SCS modems](https://github.com/harenber/ptc-go/wiki)
     - [VARA](/la5nta/pat/wiki/VARA)
 * [FAQs](/la5nta/pat/wiki)
     - [Install FAQ](/la5nta/pat/wiki/Install-FAQ)
